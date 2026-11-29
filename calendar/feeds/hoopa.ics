@@ -8,19 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:0db5cd9b26f1@community-calendar
-DTSTAMP:20261126T122452Z
-DTSTART:20261128T100000
-DTEND:20261128T170000
-SUMMARY:Small Business Day Market
-LOCATION:Hoopa Trading Post\, 11716 State Hwy 96\, Hoopa\, CA 95546
-DESCRIPTION:Handicraft jewelry\, food and community. Come for the finds\, 
- stay for the vibes! Vendors: please call 707-497-7930 to confirm your tab
- le.
-END:VEVENT
-BEGIN:VEVENT
 UID:ad51e541c0c8@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261202T140000
 DTEND:20261202T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -43,7 +32,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:c4fd650f53de@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261202T170000
 DTEND:20261202T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -63,7 +52,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b9f857f23aa@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261209T140000
 DTEND:20261209T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -86,7 +75,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:ec95458366c1@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261209T170000
 DTEND:20261209T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -106,7 +95,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:3e19d3f55871@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261216T140000
 DTEND:20261216T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -129,7 +118,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:595998a9a4c2@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261216T170000
 DTEND:20261216T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -149,7 +138,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:467a335654ec@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261223T140000
 DTEND:20261223T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -172,7 +161,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:05c1e82fe6d4@community-calendar
-DTSTAMP:20261126T122452Z
+DTSTAMP:20261129T132026Z
 DTSTART:20261223T170000
 DTEND:20261223T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
