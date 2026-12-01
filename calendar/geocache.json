@@ -58,6 +58,7 @@
  ],
  "321 dr. m.l.k. jr pkwy, arcata, ca|arcata": null,
  "321 dr. m.l.k. jr pkwy|arcata": null,
+ "3300 broadway|eureka": null,
  "333 1st st.|eureka": [
   40.805047,
   -124.168519
@@ -107,6 +108,10 @@
  "422 del norte st, eureka, ca|eureka": [
   40.790406,
   -124.16387
+ ],
+ "4465 broadway|eureka": [
+  40.764805,
+  -124.191172
  ],
  "447 main st|ferndale": [
   40.576838,

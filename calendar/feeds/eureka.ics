@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:b29a10ab388d@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261202T180000
 DTEND:20261202T200000
 SUMMARY:Dick Taylor's 4th Annual Tree Lighting
@@ -22,8 +22,27 @@ URL:https://www.visiteureka.com/event/dick-taylors-4th-annual-tree-lightin
  g/
 END:VEVENT
 BEGIN:VEVENT
+UID:cbb7a2a8f4fe@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261204T150000
+DTEND:20261204T170000
+RRULE:FREQ=DAILY;COUNT=21
+SUMMARY:Photos with Santa at Bayshore Mall
+LOCATION:Bayshore Mall\, 3300 Broadway
+DESCRIPTION:Santa is at Bayshore Mall from Friday\, December 4\, through C
+ hristmas Eve. Walk-ins are welcome\, and the mall recommends booking ahea
+ d. Santa’s hours: weekdays December 4 to 11\, 3 to 7 PM\; weekends and 
+ December 14 to 18\, from 11 AM\; December 19 to 23\, 10 AM to 8 PM\; Chri
+ stmas Eve\, 10 AM to 5 PM. The set closes for breaks\, so check the mall
+ ’s schedule before you go. Pet Photos with Santa is Saturday\, December
+  5\, 4 to 7 PM\, and a quieter Sensory Santa session is Sunday\, December
+  6\, 10 to 11 AM. Hours & booking\nhttps://www.visiteureka.com/event/phot
+ os-with-santa-at-bayshore-mall/
+URL:https://www.visiteureka.com/event/photos-with-santa-at-bayshore-mall/
+END:VEVENT
+BEGIN:VEVENT
 UID:601f4fe75a2e@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261204T160000
 DTEND:20261204T210000
 SUMMARY:46th Annual Humboldt Artisans Crafts & Music Festival
@@ -36,7 +55,7 @@ URL:https://www.humboldtartisans.com
 END:VEVENT
 BEGIN:VEVENT
 UID:237c72757514@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261204T193000
 DTEND:20261204T203000
 SUMMARY:Eureka Symphony: A Season of Light
@@ -51,8 +70,27 @@ DESCRIPTION:Eureka Symphony’s holiday concert opens with Victor Hely-Hut
 URL:https://www.visiteureka.com/event/eureka-symphony-a-season-of-light/
 END:VEVENT
 BEGIN:VEVENT
+UID:924a57cb8c4f@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261204T200000
+DTEND:20261204T210000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
 UID:2d67e3ca10fd@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261215
 SUMMARY:Holiday Window Display Contest: "Season of Cheer"
@@ -66,7 +104,7 @@ URL:https://www.visiteureka.com/event/holiday-window-display-contest-seaso
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4ea783cbf6@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261215
 SUMMARY:Winter Whimsy Quest
@@ -79,7 +117,7 @@ URL:https://www.visiteureka.com/event/winter-whimsy-quest/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ba391125ecb@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261205T100000
 DTEND:20261205T170000
 SUMMARY:46th Annual Humboldt Artisans Crafts & Music Festival
@@ -92,7 +130,7 @@ URL:https://www.humboldtartisans.com
 END:VEVENT
 BEGIN:VEVENT
 UID:f2b27b8309e2@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261205T110000
 DTEND:20261205T120000
 SUMMARY:Salty Santa Boat Parade
@@ -103,7 +141,7 @@ DESCRIPTION:Boats of every size\, from row boats to tug boats\, parade alo
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e0dd1a0d79@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261205T110000
 DTEND:20261205T160000
 RRULE:FREQ=DAILY;COUNT=2
@@ -120,7 +158,7 @@ URL:https://www.visiteureka.com/event/winter-open-studio-george-sennott-st
 END:VEVENT
 BEGIN:VEVENT
 UID:74cdf8b8e961@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261205T180000
 DTEND:20261205T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -133,7 +171,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:24176bc4d9a2@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261205T193000
 DTEND:20261205T203000
 SUMMARY:Eureka Symphony: A Season of Light
@@ -148,8 +186,41 @@ DESCRIPTION:Eureka Symphony’s holiday concert opens with Victor Hely-Hut
 URL:https://www.visiteureka.com/event/eureka-symphony-a-season-of-light/
 END:VEVENT
 BEGIN:VEVENT
+UID:35ca4875f72b@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261205T200000
+DTEND:20261205T020000
+RRULE:FREQ=DAILY;COUNT=2
+SUMMARY:Fuego: La Xótica X-Más
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:A global holiday dance party at the historic Eureka Theater\, 
+ with live DJ sets and dance performances. Saturday\, December 5\, 8 PM to
+  2 AM. Tickets & info\nhttps://www.visiteureka.com/event/fuego-la-xotica-
+ x-mas/
+URL:https://www.visiteureka.com/event/fuego-la-xotica-x-mas/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b936cc3b0fa@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261205T200000
+DTEND:20261205T210000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
 UID:5d50725f88e1@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261206T100000
 DTEND:20261206T170000
 SUMMARY:46th Annual Humboldt Artisans Crafts & Music Festival
@@ -161,8 +232,21 @@ DESCRIPTION:46th annual festival with 100+ booths of handmade gifts\, loca
 URL:https://www.humboldtartisans.com
 END:VEVENT
 BEGIN:VEVENT
+UID:ed72f98099a7@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261206T100000
+DTEND:20261206T160000
+SUMMARY:Great Western Shindig
+LOCATION:Great Western Clothing\, 4465 Broadway
+DESCRIPTION:Great Western Clothing’s annual customer appreciation day\, 
+ with one-day specials\, refreshments and more than $4\,000 in prizes. Sun
+ day\, December 6\, 10 AM to 4 PM. Free to attend.\nhttps://www.visiteurek
+ a.com/event/great-western-shindig/
+URL:https://www.visiteureka.com/event/great-western-shindig/
+END:VEVENT
+BEGIN:VEVENT
 UID:9aebda3eb857@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261206T130000
 DTEND:20261206T160000
 SUMMARY:Beginner Wreath Making Class
@@ -173,8 +257,44 @@ DESCRIPTION:Make a Christmas wreath with Misty of Blossoms. $85 per person
 URL:https://www.visiteureka.com/event/beginner-wreath-making-class-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:4f4110fa2346@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261206T140000
+DTEND:20261206T150000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
+UID:42fdd6f09cc6@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261206T140000
+DTEND:20261206T180000
+SUMMARY:The Lord of the Rings: The Fellowship of the Ring (Extended Editio
+ n)
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:The Eureka Theater kicks off its Extended Essential Cinema Dec
+ ember with The Fellowship of the Ring\, extended edition\, on the big scr
+ een. The trilogy continues with The Two Towers on Sunday\, December 13\, 
+ and The Return of the King on Sunday\, December 20\, both at 2 PM. Ticket
+ s & info\nhttps://www.visiteureka.com/event/the-lord-of-the-rings-the-fel
+ lowship-of-the-ring-extended-edition/
+URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-fellowship
+ -of-the-ring-extended-edition/
+END:VEVENT
+BEGIN:VEVENT
 UID:62090f3be3ad@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261209T170000
 DTEND:20261209T170000
 SUMMARY:Humboldt Library Foundation Holiday Gala
@@ -188,8 +308,46 @@ URL:https://www.visiteureka.com/event/humboldt-library-foundation-holiday-
  gala/
 END:VEVENT
 BEGIN:VEVENT
+UID:d42a5d2cb746@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261210T200000
+DTEND:20261210T210000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
+UID:cee5c2a73b79@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261211T200000
+DTEND:20261211T210000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
 UID:5856ddec48d6@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261212T140000
 DTEND:20261212T150000
 SUMMARY:Victorian Holiday: 125th Anniversary Tea
@@ -203,7 +361,7 @@ URL:https://www.eurekawomansclub.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1177a7eb218@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261212T180000
 DTEND:20261212T233000
 SUMMARY:Truckers Christmas Parade
@@ -218,8 +376,42 @@ URL:https://www.visiteureka.com/event/truckers-christmas-parade/2026-12-12
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:f4ccae246bd4@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261212T200000
+DTEND:20261212T210000
+SUMMARY:She Loves Me
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents She Loves Me\, the char
+ ming 1930s musical comedy about two bickering clerks at a Budapest perfum
+ e shop who don’t know they’re each other’s secret pen pals. (It’s
+  the story behind You’ve Got Mail.) Final performances: Friday and Satu
+ rday\, December 4 and 5\, at 8 PM\; Sunday\, December 6\, at 2 PM\; Thurs
+ day through Saturday\, December 10 to 12\, at 8 PM. Tickets are $25 suppo
+ rter or $20 discount. Thursday is pay what you want\, from $10. The show 
+ includes mild innuendo\, alcohol use\, the sound of a gunshot and an impl
+ ied off-stage suicide attempt. Tickets & info\nhttps://www.visiteureka.co
+ m/event/she-loves-me/
+URL:https://www.visiteureka.com/event/she-loves-me/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa7873701e9d@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261213T140000
+DTEND:20261213T183000
+SUMMARY:The Lord of the Rings: The Two Towers (Extended Edition)
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:Part two of the Eureka Theater’s Extended Essential Cinema D
+ ecember: The Two Towers\, extended edition\, on the big screen. The Retur
+ n of the King wraps up the trilogy on Sunday\, December 20\, at 2 PM. Tic
+ kets & info\nhttps://www.visiteureka.com/event/the-lord-of-the-rings-the-
+ two-towers-extended-edition/
+URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-two-towers
+ -extended-edition/
+END:VEVENT
+BEGIN:VEVENT
 UID:40cad33f85d5@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261221
 SUMMARY:North Coast Dance “The Nutcracker”
@@ -234,7 +426,7 @@ URL:https://www.visiteureka.com/event/north-coast-dance-the-nutcracker-202
 END:VEVENT
 BEGIN:VEVENT
 UID:19bae3e1102b@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261218T170000
 DTEND:20261218T210000
 SUMMARY:Christmas @ the Acres
@@ -247,7 +439,7 @@ URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
 UID:26305abc1186@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261219T100000
 DTEND:20261219T190000
 SUMMARY:Christmas @ the Acres
@@ -260,7 +452,7 @@ URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
 UID:954a41626c74@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261219T120000
 DTEND:20261219T150000
 SUMMARY:SHS Open House & Christmas PAWty
@@ -272,7 +464,7 @@ URL:https://www.visiteureka.com/event/shs-open-house-christmas-pawty/
 END:VEVENT
 BEGIN:VEVENT
 UID:168b399e19b1@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261219T130000
 DTEND:20261219T130000
 SUMMARY:Cookie Decorating Workshop (Christmas Theme)
@@ -285,7 +477,7 @@ URL:https://www.visiteureka.com/event/cookie-decorating-workshop-christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec0f5dfa9d7@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261219T140000
 DTEND:20261219T153000
 SUMMARY:A Company of Voices: 3rd Annual Holiday Tea & Concert
@@ -298,8 +490,36 @@ URL:https://www.visiteureka.com/event/a-company-of-voices-3rd-annual-holid
  ay-tea-concert/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0c02a1eca10@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261219T140000
+DTEND:20261219T160000
+SUMMARY:Holiday Matinee: The Muppet Christmas Carol
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:A holiday matinee of The Muppet Christmas Carol\, picked by co
+ mmunity vote\, with Michael Caine as Ebenezer Scrooge. A family-friendly 
+ afternoon at the historic Eureka Theater. Gremlins plays the same evening
+  at 7 PM. Tickets & info\nhttps://www.visiteureka.com/event/holiday-matin
+ ee-the-muppet-christmas-carol/
+URL:https://www.visiteureka.com/event/holiday-matinee-the-muppet-christmas
+ -carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:4beb4fdfa4e9@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261219T190000
+DTEND:20261219T210000
+SUMMARY:Holiday Evening: Gremlins
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:An evening screening of Gremlins\, voted one of the best holid
+ ay movies of all time by the Eureka Theater’s community. Is it a Christ
+ mas movie? The theater says yes. Tickets & info\nhttps://www.visiteureka.
+ com/event/holiday-evening-gremlins/
+URL:https://www.visiteureka.com/event/holiday-evening-gremlins/
+END:VEVENT
+BEGIN:VEVENT
 UID:762c6fd1457d@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261220T100000
 DTEND:20261220T160000
 SUMMARY:Christmas @ the Acres
@@ -311,8 +531,22 @@ DESCRIPTION:A three-day holiday market at Redwood Acres with vendors\, mus
 URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
+UID:d2a6c54938f6@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261220T140000
+DTEND:20261220T190000
+SUMMARY:The Lord of the Rings: The Return of the King (Extended Edition)
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:The Eureka Theater’s Extended Essential Cinema December ends
+  with The Return of the King\, extended edition\, on the big screen. Tick
+ ets & info\nhttps://www.visiteureka.com/event/the-lord-of-the-rings-the-r
+ eturn-of-the-king-extended-edition/
+URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-return-of-
+ the-king-extended-edition/
+END:VEVENT
+BEGIN:VEVENT
 UID:d9cda11aa348@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20261223T170000
 DTEND:20261223T170000
 SUMMARY:Christmas Cake Decorating Class
@@ -323,8 +557,25 @@ DESCRIPTION:Vintage-style Christmas cake decorating\; choose chocolate or
 URL:https://www.visiteureka.com/event/christmas-cake-decorating-class/
 END:VEVENT
 BEGIN:VEVENT
+UID:2643fbd72039@community-calendar
+DTSTAMP:20261201T065101Z
+DTSTART:20261231T200000
+DTEND:20261231T020000
+RRULE:FREQ=DAILY;COUNT=2
+SUMMARY:New Year's Eve with Starchild Jr. & The Groove Allegiance
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:Ring in 2027 with a night of funk at the historic Eureka Theat
+ er. Starchild Jr. (Garrett Shider\, son of Parliament-Funkadelic guitaris
+ t Garry Shider) and The Groove Allegiance bring P-Funk classics with memb
+ ers of Parliament-Funkadelic. 8 PM to 2 AM. Tickets & info\nhttps://www.v
+ isiteureka.com/event/new-years-eve-with-starchild-jr-the-groove-allegianc
+ e/
+URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
+ groove-allegiance/
+END:VEVENT
+BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -337,7 +588,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261128T165127Z
+DTSTAMP:20261201T065101Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -348,138 +599,5 @@ DESCRIPTION:The acclaimed wind quintet Imani Winds performs their “Take
  nds/
 URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
  nds/
-END:VEVENT
-BEGIN:VEVENT
-UID:c2707745384d@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270206T180000
-DTEND:20270206T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-4/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:3ae29d389c9a@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270306T180000
-DTEND:20270306T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-5/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-5/
-END:VEVENT
-BEGIN:VEVENT
-UID:66c1c34ad29e@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270403T180000
-DTEND:20270403T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-6/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:98fa20726c14@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270501T180000
-DTEND:20270501T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-7/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:ef30cf89062d@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270530T170000
-DTEND:20270530T210000
-SUMMARY:Celebration of the Arts Gala
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:The Humboldt Arts Council’s annual gala at the Morris Graves
-  Museum of Art\, honoring outstanding contributions to the arts. This yea
- r’s theme is “Art Grows Here\,” recognizing master woodworker and h
- istorical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM
- \nhttps://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05-
- 30/
-URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05
- -30/
-END:VEVENT
-BEGIN:VEVENT
-UID:773bc84d4cac@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270605T180000
-DTEND:20270605T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-8/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:65a5fe77169d@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270703T180000
-DTEND:20270703T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-9/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:6b2d63b62a52@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270807T180000
-DTEND:20270807T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-10/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:c690066aa32e@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20270904T180000
-DTEND:20270904T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-11/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:e64f479ff4b2@community-calendar
-DTSTAMP:20261128T165127Z
-DTSTART:20271002T180000
-DTEND:20271002T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-12/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-12/
 END:VEVENT
 END:VCALENDAR
