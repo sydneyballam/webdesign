@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:51:01Z",
+ "updated": "2026-12-02T04:25:08Z",
  "sheet": "read 6 row(s). Columns: title,date,end_date,start_time,end_time,town,place,address,website,description,free | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF! | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF!",
  "towns": [
   "Arcata",
@@ -2723,6 +2723,26 @@
    "source_url": "https://www.facebook.com/photo.php?fbid=122287398782132984&set=a.122132871968132984&type=3",
    "lat": 40.942069,
    "lng": -124.106218,
+   "approx": false
+  },
+  {
+   "id": "7a93ef437aa7",
+   "title": "2nd Bi-Annual Kids Corner Food Fest",
+   "date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "start_time": "13:00",
+   "end_time": "20:00",
+   "town": "Eureka",
+   "place": "Tasty Hub",
+   "address": "1935 5th Street",
+   "website": "https://www.visiteureka.com/event/2nd-bi-annual-kids-corner-food-fest/",
+   "description": "Tasty Hub and Fun With TeaFairy invite families to a Christmas-themed afternoon and evening at the 2nd Bi-Annual Kids Corner Food Fest. Look for local food trucks, desserts and sweet treats, balloon art, face painting, carnival-style games and entertainment. Saturday, December 12, 1 to 8 PM, at Tasty Hub, 1935 5th Street. Supported by Body Tuners Eureka. Follow @hum_tastyhub on Instagram for updates on participating vendors and activities.",
+   "free": false,
+   "category": "",
+   "source": "Visit Eureka",
+   "source_url": "https://www.visiteureka.com/events/",
+   "lat": 40.803908,
+   "lng": -124.151047,
    "approx": false
   },
   {
@@ -5664,26 +5684,6 @@
    "also": [],
    "lat": 40.585816,
    "lng": -124.265927,
-   "approx": false
-  },
-  {
-   "id": "3f7e7b2d62d5",
-   "title": "Eureka Chamber Music Series: Imani Winds",
-   "date": "2027-01-23",
-   "end_date": "2027-01-23",
-   "start_time": "19:30",
-   "end_time": "19:30",
-   "town": "Eureka",
-   "place": "Calvary Lutheran Church",
-   "address": "716 South Avenue",
-   "website": "https://www.visiteureka.com/event/eureka-chamber-music-series-imani-winds/",
-   "description": "The acclaimed wind quintet Imani Winds performs their \u201cTake Flight\u201d mainstage program. Doors 6:45pm, concert 7:30pm. Tickets & info",
-   "free": false,
-   "category": "",
-   "source": "Visit Eureka",
-   "source_url": "https://www.visiteureka.com/events/",
-   "lat": 40.777642,
-   "lng": -124.179131,
    "approx": false
   },
   {
