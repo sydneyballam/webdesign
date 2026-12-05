@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:f2b27b8309e2@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261205T110000
 DTEND:20261205T120000
 SUMMARY:Salty Santa Boat Parade
@@ -19,21 +19,8 @@ DESCRIPTION:Boats of every size\, from row boats to tug boats\, parade alo
  enter and everywhere in between.
 END:VEVENT
 BEGIN:VEVENT
-UID:74cdf8b8e961@community-calendar
-DTSTAMP:20261205T041921Z
-DTSTART:20261205T180000
-DTEND:20261205T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-2/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:35ca4875f72b@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261205T200000
 DTEND:20261205T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -47,7 +34,7 @@ URL:https://www.visiteureka.com/event/fuego-la-xotica-x-mas/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed72f98099a7@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261206T100000
 DTEND:20261206T160000
 SUMMARY:Great Western Shindig
@@ -60,7 +47,7 @@ URL:https://www.visiteureka.com/event/great-western-shindig/
 END:VEVENT
 BEGIN:VEVENT
 UID:9aebda3eb857@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261206T130000
 DTEND:20261206T160000
 SUMMARY:Beginner Wreath Making Class
@@ -72,7 +59,7 @@ URL:https://www.visiteureka.com/event/beginner-wreath-making-class-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:42fdd6f09cc6@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261206T140000
 DTEND:20261206T180000
 SUMMARY:The Lord of the Rings: The Fellowship of the Ring (Extended Editio
@@ -89,7 +76,7 @@ URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-fellowship
 END:VEVENT
 BEGIN:VEVENT
 UID:62090f3be3ad@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261209T170000
 DTEND:20261209T170000
 SUMMARY:Humboldt Library Foundation Holiday Gala
@@ -104,7 +91,7 @@ URL:https://www.visiteureka.com/event/humboldt-library-foundation-holiday-
 END:VEVENT
 BEGIN:VEVENT
 UID:7a93ef437aa7@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261212T130000
 DTEND:20261212T200000
 SUMMARY:2nd Bi-Annual Kids Corner Food Fest
@@ -121,7 +108,7 @@ URL:https://www.visiteureka.com/event/2nd-bi-annual-kids-corner-food-fest/
 END:VEVENT
 BEGIN:VEVENT
 UID:5856ddec48d6@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261212T140000
 DTEND:20261212T150000
 SUMMARY:Victorian Holiday: 125th Anniversary Tea
@@ -135,7 +122,7 @@ URL:https://www.eurekawomansclub.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1177a7eb218@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261212T180000
 DTEND:20261212T233000
 SUMMARY:Truckers Christmas Parade
@@ -151,7 +138,7 @@ URL:https://www.visiteureka.com/event/truckers-christmas-parade/2026-12-12
 END:VEVENT
 BEGIN:VEVENT
 UID:aa7873701e9d@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261213T140000
 DTEND:20261213T183000
 SUMMARY:The Lord of the Rings: The Two Towers (Extended Edition)
@@ -166,7 +153,7 @@ URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-two-towers
 END:VEVENT
 BEGIN:VEVENT
 UID:40cad33f85d5@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261221
 SUMMARY:North Coast Dance “The Nutcracker”
@@ -181,7 +168,7 @@ URL:https://www.visiteureka.com/event/north-coast-dance-the-nutcracker-202
 END:VEVENT
 BEGIN:VEVENT
 UID:19bae3e1102b@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261218T170000
 DTEND:20261218T210000
 SUMMARY:Christmas @ the Acres
@@ -194,7 +181,7 @@ URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
 UID:26305abc1186@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T100000
 DTEND:20261219T190000
 SUMMARY:Christmas @ the Acres
@@ -207,7 +194,7 @@ URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
 UID:954a41626c74@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T120000
 DTEND:20261219T150000
 SUMMARY:SHS Open House & Christmas PAWty
@@ -219,7 +206,7 @@ URL:https://www.visiteureka.com/event/shs-open-house-christmas-pawty/
 END:VEVENT
 BEGIN:VEVENT
 UID:168b399e19b1@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T130000
 DTEND:20261219T130000
 SUMMARY:Cookie Decorating Workshop (Christmas Theme)
@@ -232,7 +219,7 @@ URL:https://www.visiteureka.com/event/cookie-decorating-workshop-christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec0f5dfa9d7@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T140000
 DTEND:20261219T153000
 SUMMARY:A Company of Voices: 3rd Annual Holiday Tea & Concert
@@ -246,7 +233,7 @@ URL:https://www.visiteureka.com/event/a-company-of-voices-3rd-annual-holid
 END:VEVENT
 BEGIN:VEVENT
 UID:a0c02a1eca10@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T140000
 DTEND:20261219T160000
 SUMMARY:Holiday Matinee: The Muppet Christmas Carol
@@ -261,7 +248,7 @@ URL:https://www.visiteureka.com/event/holiday-matinee-the-muppet-christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:4beb4fdfa4e9@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:Holiday Evening: Gremlins
@@ -274,7 +261,7 @@ URL:https://www.visiteureka.com/event/holiday-evening-gremlins/
 END:VEVENT
 BEGIN:VEVENT
 UID:762c6fd1457d@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261220T100000
 DTEND:20261220T160000
 SUMMARY:Christmas @ the Acres
@@ -287,7 +274,7 @@ URL:https://www.visiteureka.com/event/christmas-the-acres/
 END:VEVENT
 BEGIN:VEVENT
 UID:d2a6c54938f6@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261220T140000
 DTEND:20261220T190000
 SUMMARY:The Lord of the Rings: The Return of the King (Extended Edition)
@@ -301,7 +288,7 @@ URL:https://www.visiteureka.com/event/the-lord-of-the-rings-the-return-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:d9cda11aa348@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261223T170000
 DTEND:20261223T170000
 SUMMARY:Christmas Cake Decorating Class
@@ -313,7 +300,7 @@ URL:https://www.visiteureka.com/event/christmas-cake-decorating-class/
 END:VEVENT
 BEGIN:VEVENT
 UID:2643fbd72039@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20261231T200000
 DTEND:20261231T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -330,7 +317,7 @@ URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -343,7 +330,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -357,7 +344,7 @@ URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:c2707745384d@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270206T180000
 DTEND:20270206T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -370,7 +357,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae29d389c9a@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270306T180000
 DTEND:20270306T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -383,7 +370,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:66c1c34ad29e@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270403T180000
 DTEND:20270403T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -396,7 +383,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:98fa20726c14@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270501T180000
 DTEND:20270501T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -409,7 +396,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef30cf89062d@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270530T170000
 DTEND:20270530T210000
 SUMMARY:Celebration of the Arts Gala
@@ -425,7 +412,7 @@ URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05
 END:VEVENT
 BEGIN:VEVENT
 UID:773bc84d4cac@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270605T180000
 DTEND:20270605T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -438,7 +425,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:65a5fe77169d@community-calendar
-DTSTAMP:20261205T041921Z
+DTSTAMP:20261205T221810Z
 DTSTART:20270703T180000
 DTEND:20270703T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -448,5 +435,18 @@ DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants
  month\, with art\, live music and pop-up performances. More info\nhttps:/
  /www.visiteureka.com/event/first-saturday-night-arts-alive-9/
 URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2d63b62a52@community-calendar
+DTSTAMP:20261205T221810Z
+DTSTART:20270807T180000
+DTEND:20270807T210000
+SUMMARY:First Saturday Night Arts Alive!
+LOCATION:Downtown & Old Town Eureka
+DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
+ across Old Town and Downtown stay open late on the first Saturday of the 
+ month\, with art\, live music and pop-up performances. More info\nhttps:/
+ /www.visiteureka.com/event/first-saturday-night-arts-alive-10/
+URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-10/
 END:VEVENT
 END:VCALENDAR
