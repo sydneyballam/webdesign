@@ -8,28 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:0037de1ac52e@community-calendar
-DTSTAMP:20261208T042033Z
-DTSTART:20261209T103000
-DTEND:20261209T110000
-SUMMARY:Story Time
-LOCATION:Willow Creek Library\, 39 Mayfair St
-DESCRIPTION:A special time just for young children with their caregivers a
- nd families\, story time brings children together to experience stories a
- s an event and share the oohs\, ahs\, and mystery of ‘what will happen 
- next?’ with others. Story time is a great activity for children. Childr
- en who often hear stories read aloud learn how to listen\, learn more wor
- ds and how to use them\, and absorb new facts and ideas. In the adventure
-  of story\, kids also grow in imagination\, problem-solving and creativit
- y. Kids who listen to stories are better prepared for life and school. St
- ory time at the library builds a child’s fascination with reading and t
- eaches skills that can be a lifelong advantage. Most of all\, it’s...\n
- https://willowcreekchamber.com/event/story-time/2026-12-09/
-URL:https://willowcreekchamber.com/event/story-time/2026-12-09/
-END:VEVENT
-BEGIN:VEVENT
 UID:705d2281dc1c@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261210T103000
 DTEND:20261210T110000
 SUMMARY:Storytime
@@ -39,7 +19,7 @@ URL:https://willowcreekchamber.com/event/storytime/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a3a9d4f6d44@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261211T140000
 DTEND:20261211T150000
 SUMMARY:Writers of Willow Creek
@@ -53,7 +33,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1e32acbcbe@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261211T160000
 DTEND:20261211T170000
 SUMMARY:Yoga for Every Body
@@ -64,7 +44,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:999c5fd1bd7f@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261214T180000
 DTEND:20261214T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -76,7 +56,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:3d59244a05dd@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261216T103000
 DTEND:20261216T110000
 SUMMARY:Story Time
@@ -96,7 +76,7 @@ URL:https://willowcreekchamber.com/event/story-time/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:aceeb961c84f@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261217T103000
 DTEND:20261217T110000
 SUMMARY:Storytime
@@ -106,7 +86,7 @@ URL:https://willowcreekchamber.com/event/storytime/2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:a60005d6359c@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261218T140000
 DTEND:20261218T150000
 SUMMARY:Writers of Willow Creek
@@ -120,7 +100,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:4faac3880fec@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261218T160000
 DTEND:20261218T170000
 SUMMARY:Yoga for Every Body
@@ -131,7 +111,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:b9409a848f13@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261221T180000
 DTEND:20261221T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -143,7 +123,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:c296364d2d48@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261223T103000
 DTEND:20261223T110000
 SUMMARY:Story Time
@@ -163,7 +143,7 @@ URL:https://willowcreekchamber.com/event/story-time/2026-12-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:e17433e2c0e2@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261224T103000
 DTEND:20261224T110000
 SUMMARY:Storytime
@@ -173,7 +153,7 @@ URL:https://willowcreekchamber.com/event/storytime/2026-12-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed617a9a1c6b@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261225T140000
 DTEND:20261225T150000
 SUMMARY:Writers of Willow Creek
@@ -187,7 +167,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:5232a8c8e15f@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261225T160000
 DTEND:20261225T170000
 SUMMARY:Yoga for Every Body
@@ -198,7 +178,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:18dd17983f33@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261228T180000
 DTEND:20261228T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -210,7 +190,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:aae5aafdd0b8@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261230T103000
 DTEND:20261230T110000
 SUMMARY:Story Time
@@ -230,7 +210,7 @@ URL:https://willowcreekchamber.com/event/story-time/2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5d111d81be@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261230T173000
 DTEND:20261230T183000
 SUMMARY:Willow Creek Chamber Monthly Meeting
@@ -242,7 +222,7 @@ URL:https://willowcreekchamber.com/event/willow-creek-chamber-monthly-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:cab7249fa4ac@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20261231T103000
 DTEND:20261231T110000
 SUMMARY:Storytime
@@ -252,7 +232,7 @@ URL:https://willowcreekchamber.com/event/storytime/2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f6ff3a481ea@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270101T140000
 DTEND:20270101T150000
 SUMMARY:Writers of Willow Creek
@@ -266,7 +246,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2027-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:703e4280589e@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270101T160000
 DTEND:20270101T170000
 SUMMARY:Yoga for Every Body
@@ -277,7 +257,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:14221db44356@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270104T180000
 DTEND:20270104T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -289,7 +269,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:228eab74bb6c@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270106T103000
 DTEND:20270106T110000
 SUMMARY:Story Time
@@ -308,8 +288,18 @@ DESCRIPTION:A special time just for young children with their caregivers a
 URL:https://willowcreekchamber.com/event/story-time/2027-01-06/
 END:VEVENT
 BEGIN:VEVENT
+UID:8916489dde9d@community-calendar
+DTSTAMP:20261210T065040Z
+DTSTART:20270107T103000
+DTEND:20270107T110000
+SUMMARY:Storytime
+LOCATION:Willow Creek Library\, 39 Mayfair St
+DESCRIPTION:https://willowcreekchamber.com/event/storytime/2027-01-07/
+URL:https://willowcreekchamber.com/event/storytime/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
 UID:8f1f15fdc5bb@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270107T180000
 DTEND:20270107T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -323,7 +313,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:c1a6f724b4ce@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270204T180000
 DTEND:20270204T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -337,7 +327,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:37eb08fe7315@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270304T180000
 DTEND:20270304T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -351,7 +341,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e0ba29c5e3cb@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270401T180000
 DTEND:20270401T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -365,7 +355,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e32a0b81490a@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270506T180000
 DTEND:20270506T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -379,7 +369,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:724b3e974a06@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART:20270603T180000
 DTEND:20270603T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -393,7 +383,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a3aff50a1f@community-calendar
-DTSTAMP:20261208T042033Z
+DTSTAMP:20261210T065040Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Bigfoot Daze
