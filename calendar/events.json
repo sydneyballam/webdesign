@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:22:07Z",
+ "updated": "2026-12-14T05:02:23Z",
  "sheet": "read 6 row(s). Columns: title,date,end_date,start_time,end_time,town,place,address,website,description,free | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF! | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF!",
  "towns": [
   "Arcata",
@@ -155,26 +155,6 @@
    "lat": 40.8665,
    "lng": -124.0828,
    "approx": true
-  },
-  {
-   "id": "aa7873701e9d",
-   "title": "The Lord of the Rings: The Two Towers (Extended Edition)",
-   "date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "start_time": "14:00",
-   "end_time": "18:30",
-   "town": "Eureka",
-   "place": "Eureka Theater",
-   "address": "612 F St.",
-   "website": "https://www.visiteureka.com/event/the-lord-of-the-rings-the-two-towers-extended-edition/",
-   "description": "Part two of the Eureka Theater\u2019s Extended Essential Cinema December: The Two Towers, extended edition, on the big screen. The Return of the King wraps up the trilogy on Sunday, December 20, at 2 PM. Tickets & info",
-   "free": false,
-   "category": "",
-   "source": "Visit Eureka",
-   "source_url": "https://www.visiteureka.com/events/",
-   "lat": 40.800897,
-   "lng": -124.165782,
-   "approx": false
   },
   {
    "id": "0dbccfa4bd43",
@@ -756,26 +736,6 @@
    "lat": 40.585816,
    "lng": -124.265927,
    "approx": false
-  },
-  {
-   "id": "5488281c67eb",
-   "title": "TAGA weekly golf tournament",
-   "date": "2026-12-18",
-   "end_date": "2026-12-18",
-   "start_time": "11:00",
-   "end_time": "",
-   "town": "Weaverville",
-   "place": "Trinity Alps Golf Course",
-   "address": "",
-   "website": "",
-   "description": "Trinity Alps Golf Association, weekly 18-hole tournament every Friday morning at 11 a.m., Trinity Alps Golf Course in Weaverville. Weather permitting. All golfers with an established handicap are welcome.",
-   "free": false,
-   "category": "",
-   "source": "Visit Trinity",
-   "source_url": "https://visittrinity.com/calendar/",
-   "lat": 40.7307,
-   "lng": -122.942,
-   "approx": true
   },
   {
    "id": "a60005d6359c",
@@ -1884,26 +1844,6 @@
    "lat": 40.585816,
    "lng": -124.265927,
    "approx": false
-  },
-  {
-   "id": "6dcfa45f1f7d",
-   "title": "TAGA weekly golf tournament",
-   "date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "start_time": "11:00",
-   "end_time": "",
-   "town": "Weaverville",
-   "place": "Trinity Alps Golf Course",
-   "address": "",
-   "website": "",
-   "description": "Trinity Alps Golf Association, weekly 18-hole tournament every Friday morning at 11 a.m., Trinity Alps Golf Course in Weaverville. Weather permitting. All golfers with an established handicap are welcome.",
-   "free": false,
-   "category": "",
-   "source": "Visit Trinity",
-   "source_url": "https://visittrinity.com/calendar/",
-   "lat": 40.7307,
-   "lng": -122.942,
-   "approx": true
   },
   {
    "id": "ed617a9a1c6b",
@@ -3615,6 +3555,26 @@
    "lat": 40.8021,
    "lng": -124.1637,
    "approx": true
+  },
+  {
+   "id": "33ff32d504f4",
+   "title": "Celebration of the Arts Gala",
+   "date": "2029-05-30",
+   "end_date": "2029-05-30",
+   "start_time": "17:00",
+   "end_time": "21:00",
+   "town": "Eureka",
+   "place": "Morris Graves Museum of Art",
+   "address": "636 F St",
+   "website": "https://www.visiteureka.com/event/celebration-of-the-arts-gala/2029-05-30/",
+   "description": "The Humboldt Arts Council\u2019s annual gala at the Morris Graves Museum of Art, honoring outstanding contributions to the arts. This year\u2019s theme is \u201cArt Grows Here,\u201d recognizing master woodworker and historical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM",
+   "free": false,
+   "category": "",
+   "source": "Visit Eureka",
+   "source_url": "https://www.visiteureka.com/events/",
+   "lat": 40.800599,
+   "lng": -124.165705,
+   "approx": false
   }
  ]
 }
