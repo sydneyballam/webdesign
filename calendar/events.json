@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:30:21Z",
+ "updated": "2026-12-15T16:45:32Z",
  "sheet": "read 6 row(s). Columns: title,date,end_date,start_time,end_time,town,place,address,website,description,free | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF! | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF!",
  "towns": [
   "Arcata",
@@ -11,26 +11,6 @@
   "Willow Creek"
  ],
  "events": [
-  {
-   "id": "999c5fd1bd7f",
-   "title": "Rooted in Soul Flow Yoga",
-   "date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "start_time": "18:00",
-   "end_time": "19:15",
-   "town": "Willow Creek",
-   "place": "Trinity Herbals & Wellness Center",
-   "address": "39025 HWY 299",
-   "website": "https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2026-12-14/",
-   "description": "Mondays 6-7:15pm. 5 week series. Sept 21-Oct 19",
-   "free": false,
-   "category": "",
-   "source": "Willow Creek Chamber of Commerce",
-   "source_url": "https://willowcreekchamber.com/calendar/",
-   "lat": 40.939334,
-   "lng": -123.631042,
-   "approx": false
-  },
   {
    "id": "b8d1cdfd8090",
    "title": "Humboldt County Winter Fair: Ice Skating Rink",
@@ -2963,6 +2943,26 @@
    "lat": 40.939334,
    "lng": -123.631042,
    "approx": false
+  },
+  {
+   "id": "a582a3f8123a",
+   "title": "Story Time",
+   "date": "2027-01-13",
+   "end_date": "2027-01-13",
+   "start_time": "10:30",
+   "end_time": "11:00",
+   "town": "Willow Creek",
+   "place": "Willow Creek Library",
+   "address": "39 Mayfair St",
+   "website": "https://willowcreekchamber.com/event/story-time/2027-01-13/",
+   "description": "A special time just for young children with their caregivers and families, story time brings children together to experience stories as an event and share the oohs, ahs, and mystery of \u2018what will happen next?\u2019 with others. Story time is a great activity for children. Children who often hear stories read aloud learn how to listen, learn more words and how to use them, and absorb new facts and ideas. In the adventure of story, kids also grow in imagination, problem-solving and creativity. Kids who listen to stories are better prepared for life and school. Story time at the library builds a child\u2019s fascination with reading and teaches skills that can be a lifelong advantage. Most of all, it\u2019s...",
+   "free": false,
+   "category": "",
+   "source": "Willow Creek Chamber of Commerce",
+   "source_url": "https://willowcreekchamber.com/calendar/",
+   "lat": 40.939,
+   "lng": -123.632,
+   "approx": true
   },
   {
    "id": "3f7e7b2d62d5",
