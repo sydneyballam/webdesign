@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:ef318aa31ffd@community-calendar
-DTSTAMP:20261219T120325Z
+DTSTAMP:20261219T201442Z
 DTSTART:20261219T180000
 DTEND:20261219T190000
 SUMMARY:Christmas Parade: 46th Annual Mountain Magic Christmas
@@ -17,16 +17,5 @@ LOCATION:Historic Weaverville
 DESCRIPTION:The Christmas Parade for the 46th annual Mountain Magic Christ
  mas in Historic Weaverville\, hosted by the Weaverville Chamber of Commer
  ce.
-END:VEVENT
-BEGIN:VEVENT
-UID:6dcfa45f1f7d@community-calendar
-DTSTAMP:20261219T120325Z
-DTSTART:20261225T110000
-DTEND:20261225T120000
-SUMMARY:TAGA weekly golf tournament
-LOCATION:Trinity Alps Golf Course
-DESCRIPTION:Trinity Alps Golf Association\, weekly 18-hole tournament ever
- y Friday morning at 11 a.m.\, Trinity Alps Golf Course in Weaverville. We
- ather permitting. All golfers with an established handicap are welcome.
 END:VEVENT
 END:VCALENDAR
