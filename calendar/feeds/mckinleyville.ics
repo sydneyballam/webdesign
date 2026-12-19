@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ed4ab8311047@community-calendar
-DTSTAMP:20261214T223022Z
-DTSTART:20261218T173000
-DTEND:20261218T193000
-SUMMARY:Mosaic Address Plaque or Welcome Sign Workshop
-LOCATION:The Makers' Space\, 1450 Hiller Rd\, McKinleyville\, CA
-DESCRIPTION:Make a mosaic address plaque or welcome sign. The workshop mee
- ts on both Dec 18 and Dec 19. Sign up at the-makers-space.info.\nhttps://
- the-makers-space.info
-URL:https://the-makers-space.info
-END:VEVENT
-BEGIN:VEVENT
 UID:f9fff63d7b63@community-calendar
-DTSTAMP:20261214T223022Z
+DTSTAMP:20261219T120325Z
 DTSTART:20261219T083000
 DTEND:20261219T150000
 SUMMARY:Breakfast with Santa and Holiday Fair
@@ -35,7 +23,7 @@ DESCRIPTION:Pancake breakfast hosted by the Girl Scouts\, served 8:30am to
 END:VEVENT
 BEGIN:VEVENT
 UID:d512109f4759@community-calendar
-DTSTAMP:20261214T223022Z
+DTSTAMP:20261219T120325Z
 DTSTART:20261219T173000
 DTEND:20261219T193000
 SUMMARY:Mosaic Address Plaque or Welcome Sign Workshop
@@ -47,7 +35,7 @@ URL:https://the-makers-space.info
 END:VEVENT
 BEGIN:VEVENT
 UID:1f41da001363@community-calendar
-DTSTAMP:20261214T223022Z
+DTSTAMP:20261219T120325Z
 DTSTART:20261220T110000
 DTEND:20261220T120000
 SUMMARY:Pottery Painting & Story Time
@@ -58,7 +46,7 @@ URL:https://the-makers-space.info
 END:VEVENT
 BEGIN:VEVENT
 UID:7bee4187080a@community-calendar
-DTSTAMP:20261214T223022Z
+DTSTAMP:20261219T120325Z
 DTSTART:20261220T150000
 DTEND:20261220T160000
 SUMMARY:McKinleyville Community Choir: Holiday Concert
