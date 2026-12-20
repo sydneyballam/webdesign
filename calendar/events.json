@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:03:30Z",
+ "updated": "2026-12-20T19:18:38Z",
  "sheet": "read 6 row(s). Columns: title,date,end_date,start_time,end_time,town,place,address,website,description,free | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF! | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF!",
  "towns": [
   "Arcata",
@@ -158,26 +158,6 @@
    "source_url": "https://www.facebook.com/photo.php?fbid=122287398782132984&set=a.122132871968132984&type=3",
    "lat": 40.942069,
    "lng": -124.106218,
-   "approx": false
-  },
-  {
-   "id": "d2a6c54938f6",
-   "title": "The Lord of the Rings: The Return of the King (Extended Edition)",
-   "date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "start_time": "14:00",
-   "end_time": "19:00",
-   "town": "Eureka",
-   "place": "Eureka Theater",
-   "address": "612 F St.",
-   "website": "https://www.visiteureka.com/event/the-lord-of-the-rings-the-return-of-the-king-extended-edition/",
-   "description": "The Eureka Theater\u2019s Extended Essential Cinema December ends with The Return of the King, extended edition, on the big screen. Tickets & info",
-   "free": false,
-   "category": "",
-   "source": "Visit Eureka",
-   "source_url": "https://www.visiteureka.com/events/",
-   "lat": 40.800897,
-   "lng": -124.165782,
    "approx": false
   },
   {
