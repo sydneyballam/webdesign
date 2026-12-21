@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Community Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weaverville Events
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:6dcfa45f1f7d@community-calendar
+DTSTAMP:20261221T150608Z
+DTSTART:20261225T110000
+DTEND:20261225T120000
+SUMMARY:TAGA weekly golf tournament
+LOCATION:Trinity Alps Golf Course
+DESCRIPTION:Trinity Alps Golf Association\, weekly 18-hole tournament ever
+ y Friday morning at 11 a.m.\, Trinity Alps Golf Course in Weaverville. We
+ ather permitting. All golfers with an established handicap are welcome.
+END:VEVENT
+END:VCALENDAR
