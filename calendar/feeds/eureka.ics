@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:d9cda11aa348@community-calendar
-DTSTAMP:20261220T191838Z
-DTSTART:20261223T170000
-DTEND:20261223T170000
-SUMMARY:Christmas Cake Decorating Class
-LOCATION:Carl Johnson Company\, 3950 Jacobs Ave
-DESCRIPTION:Vintage-style Christmas cake decorating\; choose chocolate or 
- gingerbread. $55 per person. Sign up\nhttps://www.visiteureka.com/event/c
- hristmas-cake-decorating-class/
-URL:https://www.visiteureka.com/event/christmas-cake-decorating-class/
-END:VEVENT
-BEGIN:VEVENT
 UID:2643fbd72039@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20261231T200000
 DTEND:20261231T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -38,7 +26,7 @@ URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -51,7 +39,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -65,7 +53,7 @@ URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:c2707745384d@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270206T180000
 DTEND:20270206T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -78,7 +66,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae29d389c9a@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270306T180000
 DTEND:20270306T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -91,7 +79,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:66c1c34ad29e@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270403T180000
 DTEND:20270403T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -104,7 +92,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:98fa20726c14@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270501T180000
 DTEND:20270501T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -117,7 +105,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef30cf89062d@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270530T170000
 DTEND:20270530T210000
 SUMMARY:Celebration of the Arts Gala
@@ -133,7 +121,7 @@ URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05
 END:VEVENT
 BEGIN:VEVENT
 UID:773bc84d4cac@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270605T180000
 DTEND:20270605T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -146,7 +134,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:65a5fe77169d@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270703T180000
 DTEND:20270703T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -159,7 +147,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-9/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b2d63b62a52@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270807T180000
 DTEND:20270807T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -172,7 +160,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:c690066aa32e@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20270904T180000
 DTEND:20270904T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -185,7 +173,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:e64f479ff4b2@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20271002T180000
 DTEND:20271002T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -198,7 +186,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:040ceef3850d@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20271106T180000
 DTEND:20271106T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -211,7 +199,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ea851b91859@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20271204T180000
 DTEND:20271204T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -224,7 +212,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed1ce918101@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20280530T170000
 DTEND:20280530T210000
 SUMMARY:Celebration of the Arts Gala
@@ -240,7 +228,7 @@ URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2028-05
 END:VEVENT
 BEGIN:VEVENT
 UID:a625b7cbd6af@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20290527T120000
 DTEND:20290527T030000
 RRULE:FREQ=DAILY;COUNT=108
@@ -253,7 +241,7 @@ URL:https://www.visiteureka.com/event/humboldt-roller-derby/2029-05-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:33ff32d504f4@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20290530T170000
 DTEND:20290530T210000
 SUMMARY:Celebration of the Arts Gala
@@ -269,7 +257,7 @@ URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2029-05
 END:VEVENT
 BEGIN:VEVENT
 UID:24b73623278c@community-calendar
-DTSTAMP:20261220T191838Z
+DTSTAMP:20261223T195655Z
 DTSTART:20300530T170000
 DTEND:20300530T210000
 SUMMARY:Celebration of the Arts Gala
