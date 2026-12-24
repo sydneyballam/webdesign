@@ -8,8 +8,24 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
+UID:b897ac5ff240@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20261224T120000
+DTEND:20261224T170000
+RRULE:FREQ=DAILY;COUNT=46
+SUMMARY:Robby Jarvis Lamoreux: “Suffer\, Survive\, Rise”
+LOCATION:Morris Graves Museum of Art\, 636 F St
+DESCRIPTION:An exhibition of abstract work by Robby Jarvis Lamoreux at the
+  Morris Graves Museum of Art\, on view December 19 to February 7. Museum 
+ hours are Wednesday to Sunday\, noon to 5pm. Admission is free on first S
+ aturdays. Exhibition info\nhttps://www.visiteureka.com/event/robby-jarvis
+ -lamoreux-suffer-survive-rise/
+URL:https://www.visiteureka.com/event/robby-jarvis-lamoreux-suffer-survive
+ -rise/
+END:VEVENT
+BEGIN:VEVENT
 UID:2643fbd72039@community-calendar
-DTSTAMP:20261223T195655Z
+DTSTAMP:20261224T211636Z
 DTSTART:20261231T200000
 DTEND:20261231T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -25,8 +41,38 @@ URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
  groove-allegiance/
 END:VEVENT
 BEGIN:VEVENT
+UID:75f0e958f71d@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270101T100000
+DTEND:20270101T100000
+SUMMARY:Resolution Run 5K
+LOCATION:Del Norte Street Pier\, 1 Del Norte St
+DESCRIPTION:Start the year with a 5K on the Eureka Waterfront Trail\, put 
+ on by the Six Rivers Running Club. The course heads south to the Hikshari
+ ’ Trail and back\, finishing at the Del Norte Street Pier parking lot a
+ t the foot of Del Norte Street. Registration & info\nhttps://www.visiteur
+ eka.com/event/resolution-run-5k/
+URL:https://www.visiteureka.com/event/resolution-run-5k/
+END:VEVENT
+BEGIN:VEVENT
+UID:7460780c662d@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270102T180000
+DTEND:20270102T203000
+SUMMARY:Cultural Center Tours at Arts Alive
+LOCATION:Da Gou Rou Louwi’ Cultural Center\, 417 2nd St
+DESCRIPTION:William “Sonny” Frank IV leads guided tours of the Da Gou 
+ Rou Louwi’ Cultural Center during Arts Alive\, covering Wiyot history\,
+  the significance of Tuluwat Island and cultural restoration. Tours run 6
+  to 7pm and 7:30 to 8:30pm\, with space for 12 people each. Advance regis
+ tration is encouraged and walk-ins are welcome. Donations are suggested. 
+ Registration & info\nhttps://www.visiteureka.com/event/cultural-center-to
+ urs-at-arts-alive/
+URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive/
+END:VEVENT
+BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261223T195655Z
+DTSTAMP:20261224T211636Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -38,8 +84,222 @@ DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants
 URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:73d8ae6c0263@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270108T183000
+DTEND:20270108T210000
+SUMMARY:Skate Night at the Muni
+LOCATION:Eureka Municipal Auditorium\, 1120 F St
+DESCRIPTION:Open roller skating for all ages at the Eureka Municipal Audit
+ orium. First come\, first served\, with room for 75 skaters. No pre-regis
+ tration. Admission & info\nhttps://www.visiteureka.com/event/skate-night-
+ at-the-muni/
+URL:https://www.visiteureka.com/event/skate-night-at-the-muni/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe0b3bbb8073@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270108T190000
+DTEND:20270108T210000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays/
+END:VEVENT
+BEGIN:VEVENT
+UID:c99d44320871@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270109T100000
+DTEND:20270109T120000
+SUMMARY:Avoiding Mulch Mistakes & Compost Chaos with Eddie Tanner
+LOCATION:College of the Redwoods
+DESCRIPTION:Eddie Tanner of Deepseeded Farm explains the basic types of mu
+ lch and compost\, when to use them and how to handle common soil problems
+  in home gardens. A Q&A follows. Hosted by Humboldt Botanical Garden. Reg
+ ister before noon on Friday\, January 8. Registration & info\nhttps://www
+ .visiteureka.com/event/avoiding-mulch-mistakes-compost-chaos-with-eddie-t
+ anner/
+URL:https://www.visiteureka.com/event/avoiding-mulch-mistakes-compost-chao
+ s-with-eddie-tanner/
+END:VEVENT
+BEGIN:VEVENT
+UID:edf0c9809200@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270109T180000
+DTEND:20270109T180000
+SUMMARY:9th Annual Rotary Yahtzee Tournament
+LOCATION:Sequoia Conference Center\, 901 Myrtle Ave
+DESCRIPTION:The Rotary Clubs of Old Town and Southwest Eureka host three r
+ ounds of Yahtzee and a championship round\, with a pasta dinner\, two bar
+ s and cash prizes. Teams play at tables of eight\, and costumes and decor
+ ated tables are encouraged. Proceeds go to the Sequoia Humane Society. Di
+ nner and drinks 6pm\, play starts 7pm. Ages 21+.\nhttps://www.visiteureka
+ .com/event/9th-annual-rotary-yahtzee-tournament/
+URL:https://www.visiteureka.com/event/9th-annual-rotary-yahtzee-tournament
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:40ede3bbb5d2@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270109T190000
+DTEND:20270109T210000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays-2/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d1dc8c7bddd@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270110T140000
+DTEND:20270110T160000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays-3/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:594f78af683e@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270115T183000
+DTEND:20270115T210000
+SUMMARY:Skate Night at the Muni
+LOCATION:Eureka Municipal Auditorium\, 1120 F St
+DESCRIPTION:Open roller skating for all ages at the Eureka Municipal Audit
+ orium. This one is New Year\, New You Night. First come\, first served\, 
+ with room for 75 skaters. No pre-registration. Admission & info\nhttps://
+ www.visiteureka.com/event/skate-night-at-the-muni-2/
+URL:https://www.visiteureka.com/event/skate-night-at-the-muni-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:31345e5f97dc@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270115T190000
+DTEND:20270115T210000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays-4/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:c998cdf640f0@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Humboldt County Ice Bowl
+LOCATION:Sequoia Park\, 3414 W St
+DESCRIPTION:A two-day charity disc golf tournament on a temporary course i
+ n Sequoia Park. Proceeds go to Food for People and the Sequoia Park Playg
+ round Fund. First rounds start at 8am both days. Player registration clos
+ es January 15. Registration & schedule\nhttps://www.visiteureka.com/event
+ /humboldt-county-ice-bowl/
+URL:https://www.visiteureka.com/event/humboldt-county-ice-bowl/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1579d49f29f@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270116T190000
+DTEND:20270116T210000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays-5/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5a063b3cb2a@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270117T140000
+DTEND:20270117T160000
+SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
+LOCATION:5th and D Street Theater
+DESCRIPTION:North Coast Repertory Theatre presents original scenes\, monol
+ ogues and short plays by local playwrights Daniel Lehman and Mitch Finn\,
+  about human connection\, isolation and being heard. Tickets & info\nhttp
+ s://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes-short-
+ plays-6/
+URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
+ -short-plays-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:12fd96cb6b73@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270117T150000
+DTEND:20270117T170000
+SUMMARY:Wine & Jazz with the Claire Bent Trio
+LOCATION:Morris Graves Museum of Art\, 636 F St
+DESCRIPTION:The Claire Bent Trio plays the Humboldt Arts Council’s month
+ ly Sunday afternoon music series. The concert is included with museum adm
+ ission. Admission & info\nhttps://www.visiteureka.com/event/wine-jazz-wit
+ h-the-claire-bent-trio/
+URL:https://www.visiteureka.com/event/wine-jazz-with-the-claire-bent-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:345ad1bb06dc@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270122T183000
+DTEND:20270122T210000
+SUMMARY:Skate Night at the Muni
+LOCATION:Eureka Municipal Auditorium\, 1120 F St
+DESCRIPTION:Open roller skating for all ages at the Eureka Municipal Audit
+ orium. First come\, first served\, with room for 75 skaters. No pre-regis
+ tration. Admission & info\nhttps://www.visiteureka.com/event/skate-night-
+ at-the-muni-3/
+URL:https://www.visiteureka.com/event/skate-night-at-the-muni-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c427fefd1b4@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270122T200000
+DTEND:20270122T213000
+SUMMARY:Adam Tiller at Savage Henry Comedy Club
+LOCATION:Savage Henry Comedy Club\, 415 5th St
+DESCRIPTION:Seattle stand-up comedian Adam Tiller returns to Savage Henry 
+ Comedy Club to headline two nights\, January 22 and 23. Tickets & info\nh
+ ttps://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-club/
+URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
+ lub/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b7e713640d7@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270123T183000
+DTEND:20270123T210000
+SUMMARY:Adult Skate Night at the Muni
+LOCATION:Eureka Municipal Auditorium\, 1120 F St
+DESCRIPTION:Open roller skating for adults at the Eureka Municipal Auditor
+ ium. First come\, first served\, with room for 75 skaters. No pre-registr
+ ation. Admission & info\nhttps://www.visiteureka.com/event/adult-skate-ni
+ ght-at-the-muni/
+URL:https://www.visiteureka.com/event/adult-skate-night-at-the-muni/
+END:VEVENT
+BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261223T195655Z
+DTSTAMP:20261224T211636Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -52,8 +312,81 @@ URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
  nds/
 END:VEVENT
 BEGIN:VEVENT
+UID:1ccb5dd99abf@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270123T200000
+DTEND:20270123T213000
+SUMMARY:Adam Tiller at Savage Henry Comedy Club
+LOCATION:Savage Henry Comedy Club\, 415 5th St
+DESCRIPTION:Seattle stand-up comedian Adam Tiller returns to Savage Henry 
+ Comedy Club to headline two nights\, January 22 and 23. Tickets & info\nh
+ ttps://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-club-
+ 2/
+URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
+ lub-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:57f18509b0ab@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270129T173000
+DTEND:20270129T210000
+SUMMARY:’Boldt Gala & Business Awards
+LOCATION:Redwood Acres
+DESCRIPTION:The Greater Eureka Chamber of Commerce honors local businesses
+  at its annual gala and awards\, held at Redwood Acres Fairgrounds\, 3750
+  Harris Street. Tickets & info\nhttps://www.visiteureka.com/event/boldt-g
+ ala-business-awards/
+URL:https://www.visiteureka.com/event/boldt-gala-business-awards/
+END:VEVENT
+BEGIN:VEVENT
+UID:8eba29c4af87@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270129T183000
+DTEND:20270129T210000
+SUMMARY:Skate Night at the Muni
+LOCATION:Eureka Municipal Auditorium\, 1120 F St
+DESCRIPTION:Open roller skating for all ages at the Eureka Municipal Audit
+ orium. First come\, first served\, with room for 75 skaters. No pre-regis
+ tration. Admission & info\nhttps://www.visiteureka.com/event/skate-night-
+ at-the-muni-4/
+URL:https://www.visiteureka.com/event/skate-night-at-the-muni-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:d88064192f98@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270315
+SUMMARY:Jim McVicker: Loleta Creamery Paintings\, 2005 to 2026
+LOCATION:Morris Graves Museum of Art\, 636 F St
+DESCRIPTION:More than twenty years of paintings of the Loleta Creamery by 
+ Jim McVicker\, who has lived in Loleta since 1990. On view at the Morris 
+ Graves Museum of Art February 6 to March 14. Museum hours are Wednesday t
+ o Sunday\, noon to 5pm. Admission is free on first Saturdays. Exhibition 
+ info\nhttps://www.visiteureka.com/event/jim-mcvicker-loleta-creamery-pain
+ tings-2005-to-2026/
+URL:https://www.visiteureka.com/event/jim-mcvicker-loleta-creamery-paintin
+ gs-2005-to-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc622d0def09@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270206T180000
+DTEND:20270206T203000
+SUMMARY:Cultural Center Tours at Arts Alive
+LOCATION:Da Gou Rou Louwi’ Cultural Center\, 417 2nd St
+DESCRIPTION:William “Sonny” Frank IV leads guided tours of the Da Gou 
+ Rou Louwi’ Cultural Center during Arts Alive\, covering Wiyot history\,
+  the significance of Tuluwat Island and cultural restoration. Tours run 6
+  to 7pm and 7:30 to 8:30pm\, with space for 12 people each. Advance regis
+ tration is encouraged and walk-ins are welcome. Donations are suggested. 
+ Registration & info\nhttps://www.visiteureka.com/event/cultural-center-to
+ urs-at-arts-alive-2/
+URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
 UID:c2707745384d@community-calendar
-DTSTAMP:20261223T195655Z
+DTSTAMP:20261224T211636Z
 DTSTART:20270206T180000
 DTEND:20270206T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -65,210 +398,35 @@ DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants
 URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
 END:VEVENT
 BEGIN:VEVENT
-UID:3ae29d389c9a@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270306T180000
-DTEND:20270306T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-5/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-5/
+UID:4b5b91e23a38@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270214T100000
+DTEND:20270214T140000
+SUMMARY:Free Eureka Repair Cafe
+LOCATION:Adorni Community Center\, 1011 Waterfront Dr.
+DESCRIPTION:Bring small broken items to be fixed\, such as bikes\, lamps\,
+  laptops\, clothing\, jewelry\, stereos and small wooden furniture. Bring
+  any repair materials you have\, and plan to take your items home the sam
+ e day. More info\nhttps://www.visiteureka.com/event/free-eureka-repair-ca
+ fe/
+URL:https://www.visiteureka.com/event/free-eureka-repair-cafe/
 END:VEVENT
 BEGIN:VEVENT
-UID:66c1c34ad29e@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270403T180000
-DTEND:20270403T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-6/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:98fa20726c14@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270501T180000
-DTEND:20270501T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-7/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:ef30cf89062d@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270530T170000
-DTEND:20270530T210000
-SUMMARY:Celebration of the Arts Gala
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:The Humboldt Arts Council’s annual gala at the Morris Graves
-  Museum of Art\, honoring outstanding contributions to the arts. This yea
- r’s theme is “Art Grows Here\,” recognizing master woodworker and h
- istorical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM
- \nhttps://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05-
- 30/
-URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2027-05
- -30/
-END:VEVENT
-BEGIN:VEVENT
-UID:773bc84d4cac@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270605T180000
-DTEND:20270605T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-8/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:65a5fe77169d@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270703T180000
-DTEND:20270703T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-9/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:6b2d63b62a52@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270807T180000
-DTEND:20270807T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-10/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:c690066aa32e@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20270904T180000
-DTEND:20270904T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-11/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:e64f479ff4b2@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20271002T180000
-DTEND:20271002T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-12/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:040ceef3850d@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20271106T180000
-DTEND:20271106T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-13/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-13/
-END:VEVENT
-BEGIN:VEVENT
-UID:9ea851b91859@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20271204T180000
-DTEND:20271204T210000
-SUMMARY:First Saturday Night Arts Alive!
-LOCATION:Downtown & Old Town Eureka
-DESCRIPTION:Galleries\, museums\, theaters\, shops\, bars and restaurants 
- across Old Town and Downtown stay open late on the first Saturday of the 
- month\, with art\, live music and pop-up performances. More info\nhttps:/
- /www.visiteureka.com/event/first-saturday-night-arts-alive-14/
-URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-14/
-END:VEVENT
-BEGIN:VEVENT
-UID:8ed1ce918101@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20280530T170000
-DTEND:20280530T210000
-SUMMARY:Celebration of the Arts Gala
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:The Humboldt Arts Council’s annual gala at the Morris Graves
-  Museum of Art\, honoring outstanding contributions to the arts. This yea
- r’s theme is “Art Grows Here\,” recognizing master woodworker and h
- istorical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM
- \nhttps://www.visiteureka.com/event/celebration-of-the-arts-gala/2028-05-
- 30/
-URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2028-05
- -30/
-END:VEVENT
-BEGIN:VEVENT
-UID:a625b7cbd6af@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20290527T120000
-DTEND:20290527T030000
-RRULE:FREQ=DAILY;COUNT=108
-SUMMARY:Humboldt Roller Derby
-LOCATION:Redwood Acres
-DESCRIPTION:Catch a high-energy home bout at the fairgrounds—it’s a di
- stinct local favorite with a rowdy\, fun atmosphere.\nhttps://www.visiteu
- reka.com/event/humboldt-roller-derby/2029-05-27/
-URL:https://www.visiteureka.com/event/humboldt-roller-derby/2029-05-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:33ff32d504f4@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20290530T170000
-DTEND:20290530T210000
-SUMMARY:Celebration of the Arts Gala
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:The Humboldt Arts Council’s annual gala at the Morris Graves
-  Museum of Art\, honoring outstanding contributions to the arts. This yea
- r’s theme is “Art Grows Here\,” recognizing master woodworker and h
- istorical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM
- \nhttps://www.visiteureka.com/event/celebration-of-the-arts-gala/2029-05-
- 30/
-URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2029-05
- -30/
-END:VEVENT
-BEGIN:VEVENT
-UID:24b73623278c@community-calendar
-DTSTAMP:20261223T195655Z
-DTSTART:20300530T170000
-DTEND:20300530T210000
-SUMMARY:Celebration of the Arts Gala
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:The Humboldt Arts Council’s annual gala at the Morris Graves
-  Museum of Art\, honoring outstanding contributions to the arts. This yea
- r’s theme is “Art Grows Here\,” recognizing master woodworker and h
- istorical conservator Eric Hollenbeck. Frequency : Annually Time : 5-9 PM
- \nhttps://www.visiteureka.com/event/celebration-of-the-arts-gala/2030-05-
- 30/
-URL:https://www.visiteureka.com/event/celebration-of-the-arts-gala/2030-05
- -30/
+UID:0c0c5fce3cc3@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270217T080000
+DTEND:20270217T133000
+SUMMARY:Foro de Negocios Latino: Latinx Business Summit
+LOCATION:Wharfinger Building\, 1 Marina Way
+DESCRIPTION:Cámara de Comercio Humboldt hosts its second annual Foro de N
+ egocios Latino\, the Latinx Business Summit\, held in Spanish. This year
+ ’s theme is “Preparando para el Futuro\,” with sessions on AI\, fin
+ ancial readiness\, small business support and entrepreneurship\, a keynot
+ e from a local restaurant owner and a Cal Poly Humboldt student panel. Pr
+ esented with the Greater Eureka Chamber of Commerce. Registration & info\
+ nhttps://www.visiteureka.com/event/foro-de-negocios-latino-latinx-busines
+ s-summit/
+URL:https://www.visiteureka.com/event/foro-de-negocios-latino-latinx-busin
+ ess-summit/
 END:VEVENT
 END:VCALENDAR

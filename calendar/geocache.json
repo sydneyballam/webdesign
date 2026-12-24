@@ -1,8 +1,24 @@
 {
+ "1 del norte st|eureka": [
+  40.790678,
+  -124.170727
+ ],
+ "1 marina way|eureka": [
+  40.801172,
+  -124.179197
+ ],
  "100 memorial dr, weaverville, ca|weaverville": null,
+ "1011 waterfront dr.|eureka": [
+  40.808051,
+  -124.154451
+ ],
  "107 mayfair street|willow creek": [
   40.93958,
   -123.629363
+ ],
+ "1120 f st|eureka": [
+  40.796821,
+  -124.164802
  ],
  "11716 state hwy 96, hoopa, ca 95546|hoopa": [
   41.053652,
@@ -75,6 +91,10 @@
   40.777819,
   -124.144468
  ],
+ "3414 w st|eureka": [
+  40.777819,
+  -124.144468
+ ],
  "370 loop rd|hoopa": null,
  "3750 harris st, eureka, ca|eureka": [
   40.78046,
@@ -112,6 +132,14 @@
  "412 g st|eureka": [
   40.802807,
   -124.165133
+ ],
+ "415 5th st|eureka": [
+  40.801838,
+  -124.166817
+ ],
+ "417 2nd st|eureka": [
+  40.804329,
+  -124.167399
  ],
  "422 del norte st, eureka, ca|eureka": [
   40.790406,

@@ -8,79 +8,17 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:6ace6748e737@community-calendar
-DTSTAMP:20261221T150608Z
-DTSTART:20270618T000000
-DTEND:20270618T233000
-RRULE:FREQ=DAILY;COUNT=5
-SUMMARY:Juneteenth Cultural Festival
-LOCATION:Arcata
-DESCRIPTION:A multi-day celebration of emancipation through culture\, educ
- ation\, art\, and community connection. Presented by Black Humboldt and t
- he Eureka Chapter of the NAACP\, the festival spans multiple venues with 
- a speaker series\, live music\, line dancing\, a vendor village\, kids’
-  zone\, and the main Day Festival at Halvorsen Park. Frequency : Annually
-  Time : Varies Vanues : Multiple Locations (Eureka\, Arcata\, Blue Lake)\
- nhttps://www.visiteureka.com/event/juneteenth-cultural-festival/2027-06-1
- 8/
-URL:https://www.visiteureka.com/event/juneteenth-cultural-festival/2027-06
- -18/
-END:VEVENT
-BEGIN:VEVENT
-UID:fd0e02648663@community-calendar
-DTSTAMP:20261221T150608Z
-DTSTART:20280618T000000
-DTEND:20280618T233000
-RRULE:FREQ=DAILY;COUNT=5
-SUMMARY:Juneteenth Cultural Festival
-LOCATION:Arcata
-DESCRIPTION:A multi-day celebration of emancipation through culture\, educ
- ation\, art\, and community connection. Presented by Black Humboldt and t
- he Eureka Chapter of the NAACP\, the festival spans multiple venues with 
- a speaker series\, live music\, line dancing\, a vendor village\, kids’
-  zone\, and the main Day Festival at Halvorsen Park. Frequency : Annually
-  Time : Varies Vanues : Multiple Locations (Eureka\, Arcata\, Blue Lake)\
- nhttps://www.visiteureka.com/event/juneteenth-cultural-festival/2028-06-1
- 8/
-URL:https://www.visiteureka.com/event/juneteenth-cultural-festival/2028-06
- -18/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f9ce063a75c@community-calendar
-DTSTAMP:20261221T150608Z
-DTSTART:20290618T000000
-DTEND:20290618T233000
-RRULE:FREQ=DAILY;COUNT=5
-SUMMARY:Juneteenth Cultural Festival
-LOCATION:Arcata
-DESCRIPTION:A multi-day celebration of emancipation through culture\, educ
- ation\, art\, and community connection. Presented by Black Humboldt and t
- he Eureka Chapter of the NAACP\, the festival spans multiple venues with 
- a speaker series\, live music\, line dancing\, a vendor village\, kids’
-  zone\, and the main Day Festival at Halvorsen Park. Frequency : Annually
-  Time : Varies Vanues : Multiple Locations (Eureka\, Arcata\, Blue Lake)\
- nhttps://www.visiteureka.com/event/juneteenth-cultural-festival/2029-06-1
- 8/
-URL:https://www.visiteureka.com/event/juneteenth-cultural-festival/2029-06
- -18/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f756f7dff0b@community-calendar
-DTSTAMP:20261221T150608Z
-DTSTART:20300618T000000
-DTEND:20300618T233000
-RRULE:FREQ=DAILY;COUNT=5
-SUMMARY:Juneteenth Cultural Festival
-LOCATION:Arcata
-DESCRIPTION:A multi-day celebration of emancipation through culture\, educ
- ation\, art\, and community connection. Presented by Black Humboldt and t
- he Eureka Chapter of the NAACP\, the festival spans multiple venues with 
- a speaker series\, live music\, line dancing\, a vendor village\, kids’
-  zone\, and the main Day Festival at Halvorsen Park. Frequency : Annually
-  Time : Varies Vanues : Multiple Locations (Eureka\, Arcata\, Blue Lake)\
- nhttps://www.visiteureka.com/event/juneteenth-cultural-festival/2030-06-1
- 8/
-URL:https://www.visiteureka.com/event/juneteenth-cultural-festival/2030-06
- -18/
+UID:085cf98d2dc0@community-calendar
+DTSTAMP:20261224T211636Z
+DTSTART:20270118T080000
+DTEND:20270118T120000
+SUMMARY:MLK Day of Service
+LOCATION:Cal Poly Humboldt
+DESCRIPTION:Volunteers check in at Cal Poly Humboldt’s Jolly Giant Commo
+ ns in Arcata\, then head to community service projects around the area\, 
+ including Eureka. Check-in is 8 to 8:20am\, with breakfast snacks and cof
+ fee. Registration & info\nhttps://www.visiteureka.com/event/mlk-day-of-se
+ rvice/
+URL:https://www.visiteureka.com/event/mlk-day-of-service/
 END:VEVENT
 END:VCALENDAR
