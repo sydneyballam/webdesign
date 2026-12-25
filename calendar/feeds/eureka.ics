@@ -8,24 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:b897ac5ff240@community-calendar
-DTSTAMP:20261224T211636Z
-DTSTART:20261224T120000
-DTEND:20261224T170000
-RRULE:FREQ=DAILY;COUNT=46
-SUMMARY:Robby Jarvis Lamoreux: “Suffer\, Survive\, Rise”
-LOCATION:Morris Graves Museum of Art\, 636 F St
-DESCRIPTION:An exhibition of abstract work by Robby Jarvis Lamoreux at the
-  Morris Graves Museum of Art\, on view December 19 to February 7. Museum 
- hours are Wednesday to Sunday\, noon to 5pm. Admission is free on first S
- aturdays. Exhibition info\nhttps://www.visiteureka.com/event/robby-jarvis
- -lamoreux-suffer-survive-rise/
-URL:https://www.visiteureka.com/event/robby-jarvis-lamoreux-suffer-survive
- -rise/
-END:VEVENT
-BEGIN:VEVENT
 UID:2643fbd72039@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20261231T200000
 DTEND:20261231T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -42,7 +26,7 @@ URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:75f0e958f71d@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270101T100000
 DTEND:20270101T100000
 SUMMARY:Resolution Run 5K
@@ -56,7 +40,7 @@ URL:https://www.visiteureka.com/event/resolution-run-5k/
 END:VEVENT
 BEGIN:VEVENT
 UID:7460780c662d@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
 SUMMARY:Cultural Center Tours at Arts Alive
@@ -72,7 +56,7 @@ URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive/
 END:VEVENT
 BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -85,7 +69,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:73d8ae6c0263@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270108T183000
 DTEND:20270108T210000
 SUMMARY:Skate Night at the Muni
@@ -98,7 +82,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni/
 END:VEVENT
 BEGIN:VEVENT
 UID:fe0b3bbb8073@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270108T190000
 DTEND:20270108T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -113,7 +97,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:c99d44320871@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270109T100000
 DTEND:20270109T120000
 SUMMARY:Avoiding Mulch Mistakes & Compost Chaos with Eddie Tanner
@@ -129,7 +113,7 @@ URL:https://www.visiteureka.com/event/avoiding-mulch-mistakes-compost-chao
 END:VEVENT
 BEGIN:VEVENT
 UID:edf0c9809200@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270109T180000
 DTEND:20270109T180000
 SUMMARY:9th Annual Rotary Yahtzee Tournament
@@ -145,7 +129,7 @@ URL:https://www.visiteureka.com/event/9th-annual-rotary-yahtzee-tournament
 END:VEVENT
 BEGIN:VEVENT
 UID:40ede3bbb5d2@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270109T190000
 DTEND:20270109T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -160,7 +144,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:6d1dc8c7bddd@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270110T140000
 DTEND:20270110T160000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -175,7 +159,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:594f78af683e@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270115T183000
 DTEND:20270115T210000
 SUMMARY:Skate Night at the Muni
@@ -188,7 +172,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:31345e5f97dc@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270115T190000
 DTEND:20270115T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -203,7 +187,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:c998cdf640f0@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Humboldt County Ice Bowl
@@ -217,7 +201,7 @@ URL:https://www.visiteureka.com/event/humboldt-county-ice-bowl/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1579d49f29f@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270116T190000
 DTEND:20270116T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -232,7 +216,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:a5a063b3cb2a@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270117T140000
 DTEND:20270117T160000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -247,7 +231,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:12fd96cb6b73@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270117T150000
 DTEND:20270117T170000
 SUMMARY:Wine & Jazz with the Claire Bent Trio
@@ -260,7 +244,7 @@ URL:https://www.visiteureka.com/event/wine-jazz-with-the-claire-bent-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:345ad1bb06dc@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270122T183000
 DTEND:20270122T210000
 SUMMARY:Skate Night at the Muni
@@ -273,7 +257,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c427fefd1b4@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270122T200000
 DTEND:20270122T213000
 SUMMARY:Adam Tiller at Savage Henry Comedy Club
@@ -286,7 +270,7 @@ URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
 END:VEVENT
 BEGIN:VEVENT
 UID:5b7e713640d7@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270123T183000
 DTEND:20270123T210000
 SUMMARY:Adult Skate Night at the Muni
@@ -299,7 +283,7 @@ URL:https://www.visiteureka.com/event/adult-skate-night-at-the-muni/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -313,7 +297,7 @@ URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:1ccb5dd99abf@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270123T200000
 DTEND:20270123T213000
 SUMMARY:Adam Tiller at Savage Henry Comedy Club
@@ -327,7 +311,7 @@ URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
 END:VEVENT
 BEGIN:VEVENT
 UID:57f18509b0ab@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270129T173000
 DTEND:20270129T210000
 SUMMARY:’Boldt Gala & Business Awards
@@ -340,7 +324,7 @@ URL:https://www.visiteureka.com/event/boldt-gala-business-awards/
 END:VEVENT
 BEGIN:VEVENT
 UID:8eba29c4af87@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270129T183000
 DTEND:20270129T210000
 SUMMARY:Skate Night at the Muni
@@ -353,7 +337,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:d88064192f98@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270315
 SUMMARY:Jim McVicker: Loleta Creamery Paintings\, 2005 to 2026
@@ -369,7 +353,7 @@ URL:https://www.visiteureka.com/event/jim-mcvicker-loleta-creamery-paintin
 END:VEVENT
 BEGIN:VEVENT
 UID:fc622d0def09@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270206T180000
 DTEND:20270206T203000
 SUMMARY:Cultural Center Tours at Arts Alive
@@ -386,7 +370,7 @@ URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive-
 END:VEVENT
 BEGIN:VEVENT
 UID:c2707745384d@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270206T180000
 DTEND:20270206T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -399,7 +383,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5b91e23a38@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270214T100000
 DTEND:20270214T140000
 SUMMARY:Free Eureka Repair Cafe
@@ -413,7 +397,7 @@ URL:https://www.visiteureka.com/event/free-eureka-repair-cafe/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c0c5fce3cc3@community-calendar
-DTSTAMP:20261224T211636Z
+DTSTAMP:20261225T012254Z
 DTSTART:20270217T080000
 DTEND:20270217T133000
 SUMMARY:Foro de Negocios Latino: Latinx Business Summit
@@ -428,5 +412,20 @@ DESCRIPTION:Cámara de Comercio Humboldt hosts its second annual Foro de N
  s-summit/
 URL:https://www.visiteureka.com/event/foro-de-negocios-latino-latinx-busin
  ess-summit/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e6e8e5eee39@community-calendar
+DTSTAMP:20261225T012254Z
+DTSTART:20270227T190000
+DTEND:20270227T233000
+SUMMARY:Eureka Theater’s 88th Birthday Bash: MarchFourth & High Step Soc
+ iety
+LOCATION:Eureka Theater\, 612 F St.
+DESCRIPTION:MarchFourth and High Step Society each play a set\, then join 
+ forces on stage as StepFourth for the Eureka Theater’s 88th birthday. A
+ ll ages. Tickets & info\nhttps://www.visiteureka.com/event/eureka-theater
+ s-88th-birthday-bash-marchfourth-high-step-society/
+URL:https://www.visiteureka.com/event/eureka-theaters-88th-birthday-bash-m
+ archfourth-high-step-society/
 END:VEVENT
 END:VCALENDAR
