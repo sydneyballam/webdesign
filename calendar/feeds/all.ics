@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:fb2f5f0b0f1d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -22,7 +22,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2bfb5b468a@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -33,44 +33,8 @@ DESCRIPTION:Slide down an all-new sledding feature! Open Nov 13 to Jan 10\
 URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:6dcfa45f1f7d@community-calendar
-DTSTAMP:20261225T085739Z
-DTSTART:20261225T110000
-DTEND:20261225T120000
-SUMMARY:TAGA weekly golf tournament
-LOCATION:Trinity Alps Golf Course
-DESCRIPTION:Trinity Alps Golf Association\, weekly 18-hole tournament ever
- y Friday morning at 11 a.m.\, Trinity Alps Golf Course in Weaverville. We
- ather permitting. All golfers with an established handicap are welcome.
-END:VEVENT
-BEGIN:VEVENT
-UID:ed617a9a1c6b@community-calendar
-DTSTAMP:20261225T085739Z
-DTSTART:20261225T140000
-DTEND:20261225T150000
-SUMMARY:Writers of Willow Creek
-LOCATION:Willow Creek Library\, 39 Mayfair St
-DESCRIPTION:A weekly meetup of local writers to create\, share\, and conne
- ct! Stop by\, get support and feedback\, and be a part of the creative pr
- ocess.\nhttps://willowcreekchamber.com/event/writers-of-willow-creek/2026
- -12-25/
-URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2026-12-2
- 5/
-END:VEVENT
-BEGIN:VEVENT
-UID:5232a8c8e15f@community-calendar
-DTSTAMP:20261225T085739Z
-DTSTART:20261225T160000
-DTEND:20261225T170000
-SUMMARY:Yoga for Every Body
-LOCATION:Trinity Herbals & Wellness Center\, 39025 HWY 299
-DESCRIPTION:https://willowcreekchamber.com/event/yoga-for-every-body-2/202
- 6-12-25/
-URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2026-12-25/
-END:VEVENT
-BEGIN:VEVENT
 UID:8735754bd095@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -83,7 +47,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d5636856aaac@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -95,7 +59,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dea3b565aed2@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -108,7 +72,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:88aaa2a11f13@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -120,7 +84,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:18dd17983f33@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261228T180000
 DTEND:20261228T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -132,7 +96,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:64a404f24423@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -145,7 +109,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec1120953272@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -157,7 +121,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e03ff75acdb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -170,7 +134,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d36a759ec44@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -182,7 +146,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:aae5aafdd0b8@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261230T103000
 DTEND:20261230T110000
 SUMMARY:Story Time
@@ -202,7 +166,7 @@ URL:https://willowcreekchamber.com/event/story-time/2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:3fb06bc2ef6c@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261230T140000
 DTEND:20261230T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -225,7 +189,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:d895a9217a19@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261230T170000
 DTEND:20261230T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -245,7 +209,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5d111d81be@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261230T173000
 DTEND:20261230T183000
 SUMMARY:Willow Creek Chamber Monthly Meeting
@@ -257,7 +221,7 @@ URL:https://willowcreekchamber.com/event/willow-creek-chamber-monthly-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:eba031e7cddb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -270,7 +234,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e421471798dd@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -282,7 +246,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cab7249fa4ac@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261231T103000
 DTEND:20261231T110000
 SUMMARY:Storytime
@@ -292,7 +256,7 @@ URL:https://willowcreekchamber.com/event/storytime/2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:2643fbd72039@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20261231T200000
 DTEND:20261231T020000
 RRULE:FREQ=DAILY;COUNT=2
@@ -309,7 +273,7 @@ URL:https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:76ae0b6a08a1@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -322,7 +286,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9882cee5040d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -334,7 +298,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:75f0e958f71d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270101T100000
 DTEND:20270101T100000
 SUMMARY:Resolution Run 5K
@@ -348,7 +312,7 @@ URL:https://www.visiteureka.com/event/resolution-run-5k/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f6ff3a481ea@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270101T140000
 DTEND:20270101T150000
 SUMMARY:Writers of Willow Creek
@@ -362,7 +326,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2027-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:703e4280589e@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270101T160000
 DTEND:20270101T170000
 SUMMARY:Yoga for Every Body
@@ -373,7 +337,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:d827f639acac@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -386,7 +350,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:617a9b4aabf9@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -398,7 +362,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7460780c662d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
 SUMMARY:Cultural Center Tours at Arts Alive
@@ -414,7 +378,7 @@ URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive/
 END:VEVENT
 BEGIN:VEVENT
 UID:711cf55c32a1@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270102T180000
 DTEND:20270102T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -427,7 +391,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:08bfd6a0bab8@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -440,7 +404,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:28f8d55ed7e7@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -452,7 +416,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:14221db44356@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270104T180000
 DTEND:20270104T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -464,7 +428,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5fb2c4955c@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -477,7 +441,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d4032fb75a9@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -489,7 +453,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:88bf0bbb28fd@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -502,7 +466,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7f9751211e67@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -514,7 +478,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:228eab74bb6c@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270106T103000
 DTEND:20270106T110000
 SUMMARY:Story Time
@@ -534,7 +498,7 @@ URL:https://willowcreekchamber.com/event/story-time/2027-01-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:2b0d5f703cf1@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270106T140000
 DTEND:20270106T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -557,7 +521,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:c3b82b0c0199@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270106T170000
 DTEND:20270106T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -577,7 +541,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:eb90a7fcfc62@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -590,7 +554,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6b0c1646fb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -602,7 +566,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8916489dde9d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270107T103000
 DTEND:20270107T110000
 SUMMARY:Storytime
@@ -612,7 +576,7 @@ URL:https://willowcreekchamber.com/event/storytime/2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f1f15fdc5bb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270107T180000
 DTEND:20270107T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -626,7 +590,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e99a32e5a2fb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -639,7 +603,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9cb0a666bd1c@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -651,7 +615,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:041a86c80789@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270108T140000
 DTEND:20270108T150000
 SUMMARY:Writers of Willow Creek
@@ -665,7 +629,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2027-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:ad266f2ac6d1@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270108T160000
 DTEND:20270108T170000
 SUMMARY:Yoga for Every Body
@@ -676,7 +640,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2027-01-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:73d8ae6c0263@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270108T183000
 DTEND:20270108T210000
 SUMMARY:Skate Night at the Muni
@@ -689,7 +653,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni/
 END:VEVENT
 BEGIN:VEVENT
 UID:fe0b3bbb8073@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270108T190000
 DTEND:20270108T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -704,7 +668,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:74de25639a0e@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -717,7 +681,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:244baf9e3622@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -729,7 +693,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c99d44320871@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270109T100000
 DTEND:20270109T120000
 SUMMARY:Avoiding Mulch Mistakes & Compost Chaos with Eddie Tanner
@@ -745,7 +709,7 @@ URL:https://www.visiteureka.com/event/avoiding-mulch-mistakes-compost-chao
 END:VEVENT
 BEGIN:VEVENT
 UID:edf0c9809200@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270109T180000
 DTEND:20270109T180000
 SUMMARY:9th Annual Rotary Yahtzee Tournament
@@ -761,7 +725,7 @@ URL:https://www.visiteureka.com/event/9th-annual-rotary-yahtzee-tournament
 END:VEVENT
 BEGIN:VEVENT
 UID:40ede3bbb5d2@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270109T190000
 DTEND:20270109T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -776,7 +740,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:1c92e4202a2b@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -789,7 +753,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3cc1e0a472df@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -801,7 +765,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d1dc8c7bddd@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270110T140000
 DTEND:20270110T160000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -816,7 +780,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:dfd873c9c97c@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270111T180000
 DTEND:20270111T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -828,7 +792,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:a582a3f8123a@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270113T103000
 DTEND:20270113T110000
 SUMMARY:Story Time
@@ -848,7 +812,7 @@ URL:https://willowcreekchamber.com/event/story-time/2027-01-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:dd7873bd3377@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270113T140000
 DTEND:20270113T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -871,7 +835,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:d891197c05aa@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270113T170000
 DTEND:20270113T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -891,7 +855,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:8a41e2087951@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270114T103000
 DTEND:20270114T110000
 SUMMARY:Storytime
@@ -901,7 +865,7 @@ URL:https://willowcreekchamber.com/event/storytime/2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:d785bc092ebf@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270115T140000
 DTEND:20270115T150000
 SUMMARY:Writers of Willow Creek
@@ -915,7 +879,7 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2027-01-1
 END:VEVENT
 BEGIN:VEVENT
 UID:b7061f1a99b0@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270115T160000
 DTEND:20270115T170000
 SUMMARY:Yoga for Every Body
@@ -926,7 +890,7 @@ URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2027-01-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:594f78af683e@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270115T183000
 DTEND:20270115T210000
 SUMMARY:Skate Night at the Muni
@@ -939,7 +903,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:31345e5f97dc@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270115T190000
 DTEND:20270115T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -954,7 +918,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:c998cdf640f0@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Humboldt County Ice Bowl
@@ -968,7 +932,7 @@ URL:https://www.visiteureka.com/event/humboldt-county-ice-bowl/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1579d49f29f@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270116T190000
 DTEND:20270116T210000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -983,7 +947,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:a5a063b3cb2a@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270117T140000
 DTEND:20270117T160000
 SUMMARY:Someone to Talk To: Monologues\, Scenes & Short Plays
@@ -998,7 +962,7 @@ URL:https://www.visiteureka.com/event/someone-to-talk-to-monologues-scenes
 END:VEVENT
 BEGIN:VEVENT
 UID:12fd96cb6b73@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270117T150000
 DTEND:20270117T170000
 SUMMARY:Wine & Jazz with the Claire Bent Trio
@@ -1011,7 +975,7 @@ URL:https://www.visiteureka.com/event/wine-jazz-with-the-claire-bent-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:085cf98d2dc0@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270118T080000
 DTEND:20270118T120000
 SUMMARY:MLK Day of Service
@@ -1025,7 +989,7 @@ URL:https://www.visiteureka.com/event/mlk-day-of-service/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d9b7bf64ad2@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270118T180000
 DTEND:20270118T191500
 SUMMARY:Rooted in Soul Flow Yoga
@@ -1037,7 +1001,7 @@ URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:b21a990a5642@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270120T103000
 DTEND:20270120T110000
 SUMMARY:Story Time
@@ -1057,7 +1021,7 @@ URL:https://willowcreekchamber.com/event/story-time/2027-01-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:94276f6fa809@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270120T140000
 DTEND:20270120T163000
 SUMMARY:Kim Yerton Library\, Free Tech Support with Acorn Wireless (By App
@@ -1080,7 +1044,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-free-tech-supp
 END:VEVENT
 BEGIN:VEVENT
 UID:1d7e3b577af7@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270120T170000
 DTEND:20270120T194500
 SUMMARY:Kim Yerton Library\, Cribbage & Game Night
@@ -1100,7 +1064,7 @@ URL:https://willowcreekchamber.com/event/kim-yerton-library-cribbage-game-
 END:VEVENT
 BEGIN:VEVENT
 UID:7674b1eb0538@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270121T103000
 DTEND:20270121T110000
 SUMMARY:Storytime
@@ -1110,7 +1074,7 @@ URL:https://willowcreekchamber.com/event/storytime/2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:4ff3125cdde4@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270122T140000
 DTEND:20270122T150000
 SUMMARY:Writers of Willow Creek
@@ -1123,8 +1087,19 @@ URL:https://willowcreekchamber.com/event/writers-of-willow-creek/2027-01-2
  2/
 END:VEVENT
 BEGIN:VEVENT
+UID:040a12618eae@community-calendar
+DTSTAMP:20261226T021845Z
+DTSTART:20270122T160000
+DTEND:20270122T170000
+SUMMARY:Yoga for Every Body
+LOCATION:Trinity Herbals & Wellness Center\, 39025 HWY 299
+DESCRIPTION:https://willowcreekchamber.com/event/yoga-for-every-body-2/202
+ 7-01-22/
+URL:https://willowcreekchamber.com/event/yoga-for-every-body-2/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
 UID:345ad1bb06dc@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270122T183000
 DTEND:20270122T210000
 SUMMARY:Skate Night at the Muni
@@ -1137,7 +1112,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c427fefd1b4@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270122T200000
 DTEND:20270122T213000
 SUMMARY:Adam Tiller at Savage Henry Comedy Club
@@ -1150,7 +1125,7 @@ URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
 END:VEVENT
 BEGIN:VEVENT
 UID:5b7e713640d7@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270123T183000
 DTEND:20270123T210000
 SUMMARY:Adult Skate Night at the Muni
@@ -1163,7 +1138,7 @@ URL:https://www.visiteureka.com/event/adult-skate-night-at-the-muni/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7e7b2d62d5@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270123T193000
 DTEND:20270123T193000
 SUMMARY:Eureka Chamber Music Series: Imani Winds
@@ -1177,7 +1152,7 @@ URL:https://www.visiteureka.com/event/eureka-chamber-music-series-imani-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:1ccb5dd99abf@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270123T200000
 DTEND:20270123T213000
 SUMMARY:Adam Tiller at Savage Henry Comedy Club
@@ -1190,8 +1165,20 @@ URL:https://www.visiteureka.com/event/adam-tiller-at-savage-henry-comedy-c
  lub-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20815c9d49b@community-calendar
+DTSTAMP:20261226T021845Z
+DTSTART:20270125T180000
+DTEND:20270125T191500
+SUMMARY:Rooted in Soul Flow Yoga
+LOCATION:Trinity Herbals & Wellness Center\, 39025 HWY 299
+DESCRIPTION:Mondays 6-7:15pm. 5 week series. Sept 21-Oct 19\nhttps://willo
+ wcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-25/
+URL:https://willowcreekchamber.com/event/rooted-in-soul-flow-yoga/2027-01-
+ 25/
+END:VEVENT
+BEGIN:VEVENT
 UID:57f18509b0ab@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270129T173000
 DTEND:20270129T210000
 SUMMARY:’Boldt Gala & Business Awards
@@ -1204,7 +1191,7 @@ URL:https://www.visiteureka.com/event/boldt-gala-business-awards/
 END:VEVENT
 BEGIN:VEVENT
 UID:8eba29c4af87@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270129T183000
 DTEND:20270129T210000
 SUMMARY:Skate Night at the Muni
@@ -1217,7 +1204,7 @@ URL:https://www.visiteureka.com/event/skate-night-at-the-muni-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:c1a6f724b4ce@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270204T180000
 DTEND:20270204T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -1231,7 +1218,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:d88064192f98@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270315
 SUMMARY:Jim McVicker: Loleta Creamery Paintings\, 2005 to 2026
@@ -1247,7 +1234,7 @@ URL:https://www.visiteureka.com/event/jim-mcvicker-loleta-creamery-paintin
 END:VEVENT
 BEGIN:VEVENT
 UID:fc622d0def09@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270206T180000
 DTEND:20270206T203000
 SUMMARY:Cultural Center Tours at Arts Alive
@@ -1264,7 +1251,7 @@ URL:https://www.visiteureka.com/event/cultural-center-tours-at-arts-alive-
 END:VEVENT
 BEGIN:VEVENT
 UID:c2707745384d@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270206T180000
 DTEND:20270206T210000
 SUMMARY:First Saturday Night Arts Alive!
@@ -1277,7 +1264,7 @@ URL:https://www.visiteureka.com/event/first-saturday-night-arts-alive-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5b91e23a38@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270214T100000
 DTEND:20270214T140000
 SUMMARY:Free Eureka Repair Cafe
@@ -1291,7 +1278,7 @@ URL:https://www.visiteureka.com/event/free-eureka-repair-cafe/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c0c5fce3cc3@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270217T080000
 DTEND:20270217T133000
 SUMMARY:Foro de Negocios Latino: Latinx Business Summit
@@ -1309,7 +1296,7 @@ URL:https://www.visiteureka.com/event/foro-de-negocios-latino-latinx-busin
 END:VEVENT
 BEGIN:VEVENT
 UID:3e6e8e5eee39@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270227T190000
 DTEND:20270227T233000
 SUMMARY:Eureka Theater’s 88th Birthday Bash: MarchFourth & High Step Soc
@@ -1324,7 +1311,7 @@ URL:https://www.visiteureka.com/event/eureka-theaters-88th-birthday-bash-m
 END:VEVENT
 BEGIN:VEVENT
 UID:37eb08fe7315@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270304T180000
 DTEND:20270304T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -1338,7 +1325,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e0ba29c5e3cb@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270401T180000
 DTEND:20270401T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -1352,7 +1339,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e32a0b81490a@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270506T180000
 DTEND:20270506T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -1366,7 +1353,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:724b3e974a06@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART:20270603T180000
 DTEND:20270603T190000
 SUMMARY:Willow Creek Fire Safe Council Monthly Board Meeting
@@ -1380,7 +1367,7 @@ URL:https://us06web.zoom.us/j/86943975943?pwd=qamI5EEDfB6Nbn5HSbuJouliqQt7
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a3aff50a1f@community-calendar
-DTSTAMP:20261225T085739Z
+DTSTAMP:20261226T021845Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Bigfoot Daze
