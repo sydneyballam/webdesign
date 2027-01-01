@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:31:32Z",
+ "updated": "2027-01-01T06:47:08Z",
  "sheet": "read 6 row(s). Columns: title,date,end_date,start_time,end_time,town,place,address,website,description,free | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF! | row: #REF!,#REF!,#REF!,#REF!,#REF!,#REF!,#REF!",
  "towns": [
   "Arcata",
@@ -74,26 +74,6 @@
    "approx": false
   },
   {
-   "id": "2643fbd72039",
-   "title": "New Year's Eve with Starchild Jr. & The Groove Allegiance",
-   "date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "start_time": "20:00",
-   "end_time": "02:00",
-   "town": "Eureka",
-   "place": "Eureka Theater",
-   "address": "612 F St.",
-   "website": "https://www.visiteureka.com/event/new-years-eve-with-starchild-jr-the-groove-allegiance/",
-   "description": "Ring in 2027 with a night of funk at the historic Eureka Theater. Starchild Jr. (Garrett Shider, son of Parliament-Funkadelic guitarist Garry Shider) and The Groove Allegiance bring P-Funk classics with members of Parliament-Funkadelic. 8 PM to 2 AM. Tickets & info",
-   "free": false,
-   "category": "",
-   "source": "Visit Eureka",
-   "source_url": "https://www.visiteureka.com/events/",
-   "lat": 40.800897,
-   "lng": -124.165782,
-   "approx": false
-  },
-  {
    "id": "76ae0b6a08a1",
    "title": "Humboldt County Winter Fair: Ice Skating Rink",
    "date": "2027-01-01",
@@ -153,26 +133,6 @@
    ],
    "lat": 40.585816,
    "lng": -124.265927,
-   "approx": false
-  },
-  {
-   "id": "75f0e958f71d",
-   "title": "Resolution Run 5K",
-   "date": "2027-01-01",
-   "end_date": "2027-01-01",
-   "start_time": "10:00",
-   "end_time": "10:00",
-   "town": "Eureka",
-   "place": "Del Norte Street Pier",
-   "address": "1 Del Norte St",
-   "website": "https://www.visiteureka.com/event/resolution-run-5k/",
-   "description": "Start the year with a 5K on the Eureka Waterfront Trail, put on by the Six Rivers Running Club. The course heads south to the Hikshari\u2019 Trail and back, finishing at the Del Norte Street Pier parking lot at the foot of Del Norte Street. Registration & info",
-   "free": false,
-   "category": "",
-   "source": "Visit Eureka",
-   "source_url": "https://www.visiteureka.com/events/",
-   "lat": 40.790678,
-   "lng": -124.170727,
    "approx": false
   },
   {
@@ -1821,6 +1781,26 @@
    "approx": false
   },
   {
+   "id": "3ae29d389c9a",
+   "title": "First Saturday Night Arts Alive!",
+   "date": "2027-03-06",
+   "end_date": "2027-03-06",
+   "start_time": "18:00",
+   "end_time": "21:00",
+   "town": "Eureka",
+   "place": "Downtown & Old Town Eureka",
+   "address": "",
+   "website": "https://www.visiteureka.com/event/first-saturday-night-arts-alive-5/",
+   "description": "Galleries, museums, theaters, shops, bars and restaurants across Old Town and Downtown stay open late on the first Saturday of the month, with art, live music and pop-up performances. More info",
+   "free": false,
+   "category": "",
+   "source": "Visit Eureka",
+   "source_url": "https://www.visiteureka.com/events/",
+   "lat": 40.8021,
+   "lng": -124.1637,
+   "approx": true
+  },
+  {
    "id": "e0ba29c5e3cb",
    "title": "Willow Creek Fire Safe Council Monthly Board Meeting",
    "date": "2027-04-01",
@@ -1840,6 +1820,26 @@
    "lat": 40.919923,
    "lng": -123.619584,
    "approx": false
+  },
+  {
+   "id": "66c1c34ad29e",
+   "title": "First Saturday Night Arts Alive!",
+   "date": "2027-04-03",
+   "end_date": "2027-04-03",
+   "start_time": "18:00",
+   "end_time": "21:00",
+   "town": "Eureka",
+   "place": "Downtown & Old Town Eureka",
+   "address": "",
+   "website": "https://www.visiteureka.com/event/first-saturday-night-arts-alive-6/",
+   "description": "Galleries, museums, theaters, shops, bars and restaurants across Old Town and Downtown stay open late on the first Saturday of the month, with art, live music and pop-up performances. More info",
+   "free": false,
+   "category": "",
+   "source": "Visit Eureka",
+   "source_url": "https://www.visiteureka.com/events/",
+   "lat": 40.8021,
+   "lng": -124.1637,
+   "approx": true
   },
   {
    "id": "e32a0b81490a",
