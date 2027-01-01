@@ -8,33 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:eba031e7cddb@community-calendar
-DTSTAMP:20261231T092137Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
-LOCATION:Humboldt County Fairgrounds\, 1250 Fifth Street\, Ferndale\, CA
-DESCRIPTION:Glide across the ice with friends and family! Open Nov 13 to J
- an 10\, closed Mondays. Part of the Humboldt County Winter Fair. Check th
- e fair's website for session times and prices.\nhttps://www.humboldtcount
- yfair.org/
-URL:https://www.humboldtcountyfair.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:e421471798dd@community-calendar
-DTSTAMP:20261231T092137Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
-LOCATION:Humboldt County Fairgrounds\, 1250 Fifth Street\, Ferndale\, CA
-DESCRIPTION:Slide down an all-new sledding feature! Open Nov 13 to Jan 10\
- , closed Mondays. Part of the Humboldt County Winter Fair. Check the fair
- 's website for hours and prices.\nhttps://www.humboldtcountyfair.org/
-URL:https://www.humboldtcountyfair.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:76ae0b6a08a1@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -47,7 +22,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9882cee5040d@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -59,7 +34,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d827f639acac@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -72,7 +47,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:617a9b4aabf9@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -84,7 +59,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:08bfd6a0bab8@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -97,7 +72,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:28f8d55ed7e7@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -109,7 +84,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5fb2c4955c@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -122,7 +97,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d4032fb75a9@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -134,7 +109,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:88bf0bbb28fd@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -147,7 +122,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7f9751211e67@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -159,7 +134,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb90a7fcfc62@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -172,7 +147,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6b0c1646fb@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -184,7 +159,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e99a32e5a2fb@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -197,7 +172,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9cb0a666bd1c@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -209,7 +184,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:74de25639a0e@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -222,7 +197,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:244baf9e3622@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
@@ -234,7 +209,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:1c92e4202a2b@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Humboldt County Winter Fair: Ice Skating Rink
@@ -247,7 +222,7 @@ URL:https://www.humboldtcountyfair.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:3cc1e0a472df@community-calendar
-DTSTAMP:20261231T092137Z
+DTSTAMP:20270101T154816Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Humboldt County Winter Fair: Polar Bunny Hill
